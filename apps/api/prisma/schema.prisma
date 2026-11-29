@@ -1,0 +1,359 @@
+// قاعدة بيانات مطبعة الكرتون — إعادة بناء مخطط Printer.mdf على PostgreSQL
+//
+// قرارات التصميم مقابل الأصل:
+//  • tb_order + tb_various + tb_nshra  →  جدول Card واحد بحقل kind.
+//    الأصل كان يكرّر نفس الأعمدة في ثلاثة جداول، ويتقاسم الثلاثة عدّاد
+//    serial_number واحداً يُحسب بـ max()+1 لحظة الحفظ — وهو ما يتكرر عند
+//    الحفظ المتزامن. جدول واحد + قيد فريد + تسلسل قاعدة بيانات يحلّ ذلك نهائياً.
+//  • tb_order_content + tb_various_content → CardSheet
+//  • tb_price_order + tb_price_various     → CardPricing
+//  • الأعمدة التي كانت nvarchar وهي في حقيقتها أرقام أو تواريخ
+//    (price, date, gramag, repeat, number) صارت Decimal / Date / Int.
+//  • المبالغ Decimal لا float — الأصل كان يستخدم دقة مفردة فتتراكم أخطاء الجمع.
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+/// الزبائن — tb_customer
+model Customer {
+  id        Int      @id @default(autoincrement())
+  name      String   @db.VarChar(120)
+  code      String?  @db.VarChar(50) // tb_customer.number — رقم الزبون
+  phone     String?  @db.VarChar(50)
+  mobile    String?  @db.VarChar(50)
+  fax       String?  @db.VarChar(50)
+  email     String?  @db.VarChar(120)
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  works Work[]
+  cards Card[]
+
+  @@index([name])
+  @@map("customers")
+}
+
+/// التجار — tb_tager
+model Trader {
+  id        Int      @id @default(autoincrement())
+  name      String   @db.VarChar(120)
+  phone     String?  @db.VarChar(50)
+  fax       String?  @db.VarChar(50)
+  createdAt DateTime @default(now())
+
+  sheets Sheet[]
+
+  @@map("traders")
+}
+
+/// أصناف الكرتون — tb_class
+model CardboardClass {
+  id   Int    @id @default(autoincrement())
+  name String @unique @db.VarChar(80)
+
+  sheets Sheet[]
+
+  @@map("cardboard_classes")
+}
+
+/// المستودعات — tb_stock
+model Stock {
+  id   Int    @id @default(autoincrement())
+  name String @unique @db.VarChar(80)
+
+  sheets Sheet[]
+
+  @@map("stocks")
+}
+
+/// القوالب — tb_work_measure. qeyas1/qeyas2 بالسنتيمتر
+model Template {
+  id             Int      @id @default(autoincrement())
+  width          Decimal  @db.Decimal(10, 2) // qeyas1
+  length         Decimal  @db.Decimal(10, 2) // qeyas2
+  repeat         Int // عدد القطع المطبوعة على اللوح
+  templateNumber String   @db.VarChar(50)
+  measure        String   @db.VarChar(80) // الوصف الظاهر في القوائم
+  gramage        Int // الغراماج المقترح غ/م²
+  createdAt      DateTime @default(now())
+
+  works Work[]
+
+  @@map("templates")
+}
+
+/// الأعمال — tb_work. كل عمل مرتبط بزبون وقالب
+model Work {
+  id         BigInt   @id @default(autoincrement())
+  name       String   @db.VarChar(120)
+  customerId Int
+  templateId Int
+  /// 0 لا يوجد · 1 وجه · 2 خلف · 3 وجهين
+  uv         Int      @default(0) @db.SmallInt
+  lam        Int      @default(0) @db.SmallInt
+  mat        Int      @default(0) @db.SmallInt
+  bals       Boolean  @default(false)
+  createdAt  DateTime @default(now())
+  updatedAt  DateTime @updatedAt
+
+  customer Customer @relation(fields: [customerId], references: [id])
+  template Template @relation(fields: [templateId], references: [id])
+  cards    Card[]
+
+  @@index([customerId])
+  @@index([name])
+  @@map("works")
+}
+
+/// مخزون ألواح الكرتون — tb_content
+model Sheet {
+  id       BigInt @id @default(autoincrement())
+  traderId Int
+  stockId  Int
+  classId  Int
+
+  docNumber Int?    @map("doc_number") // docnum: رقم المستند
+  gramage   Int // غ/م²
+  code      String? @db.VarChar(50) // tb_content.No
+  width     Decimal @db.Decimal(10, 2) // keyas1
+  length    Decimal @db.Decimal(10, 2) // keyas2
+  source    String? @db.VarChar(80)
+
+  /// سعر الشراء. كان nvarchar في الأصل
+  price         Decimal   @default(0) @db.Decimal(14, 4)
+  /// pricetype: true ⇒ السعر بالكيلوغرام، false ⇒ السعر باللوح
+  priceByWeight Boolean   @default(false)
+  purchaseDate  DateTime? @db.Date
+
+  /// العدد المتوفر حالياً. جدول اختيار الألواح يعرض فقط ما عدده ≥ 2
+  quantity     Int @default(0)
+  /// orgNum: العدد الأصلي عند الإدخال — للمقارنة والتدقيق
+  originalQty  Int @default(0)
+  /// excel_order: ترتيب العرض داخل الصنف، يُعاد توليده بالغراماج
+  displayOrder Int @default(0)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  trader     Trader         @relation(fields: [traderId], references: [id])
+  stock      Stock          @relation(fields: [stockId], references: [id])
+  class      CardboardClass @relation(fields: [classId], references: [id])
+  cardSheets CardSheet[]
+  moves      SheetMove[]
+
+  @@index([gramage])
+  @@index([classId, gramage])
+  @@index([quantity])
+  @@map("sheets")
+}
+
+enum CardKind {
+  /// بطاقة عمل — الطلب العادي على الكرتون
+  ORDER
+  /// بطاقة عمل منوعة — قياس حر دون قالب مسجَّل
+  VARIOUS
+  /// بطاقة عمل دفاتر — تضيف مفهوم التقاطيع
+  BOOK
+  /// بطاقة عمل نشرة — تحسب الأطباق بدل الكبسات
+  NSHRA
+}
+
+/// بطاقات العمل — توحيد tb_order و tb_various و tb_nshra
+model Card {
+  id   BigInt   @id @default(autoincrement())
+  kind CardKind
+
+  /// الرقم التسلسلي المشترك بين كل الأنواع — فريد، يملؤه تسلسل قاعدة البيانات
+  serialNumber Int @unique @default(autoincrement())
+
+  customerId Int
+  /// للبطاقة العادية فقط: العمل المسجَّل. المنوعة والدفاتر والنشرة بقياس حر
+  workId     BigInt?
+  /// اسم العمل: من tb_work للعادية، ومن workN للباقي
+  workName   String  @db.VarChar(160)
+
+  /// لقطة من القالب وقت الحفظ — حتى لا تتغيّر البطاقة إذا عُدّل القالب لاحقاً
+  formWidth      Decimal @db.Decimal(10, 2) // qeyas1
+  formLength     Decimal @db.Decimal(10, 2) // qeyas2
+  repeat         Int // التكرار
+  gramage        Int     @default(0)
+  templateNumber String? @db.VarChar(50)
+
+  amount Int // الكمية المطلوبة
+  kabsat Int // عدد الكبسات (أو الأطباق للنشرة)
+
+  /// التقاطيع وعددها — للدفاتر
+  takem    Int?
+  takemNum Int?
+  tarkem   String? @db.VarChar(50)
+
+  color1 String @default("") @db.VarChar(80)
+  color2 String @default("") @db.VarChar(80)
+  color3 String @default("") @db.VarChar(80)
+
+  /// 0 لا يوجد · 1 وجه · 2 خلف · 3 وجهين
+  uv  Int @default(0) @db.SmallInt
+  lam Int @default(0) @db.SmallInt // salvana_la
+  mat Int @default(0) @db.SmallInt // salvana_ma
+
+  tebo    Boolean @default(false)
+  brezo   Boolean @default(false)
+  bals    Boolean @default(false)
+  sorm    Boolean @default(false)
+  sormNum String? @db.VarChar(10)
+  gto     Boolean @default(false)
+  gtoNum  String? @db.VarChar(10)
+
+  note String @default("")
+
+  receivedDay DateTime @db.Date // recieved_day: تاريخ استلام الطلب
+  finishedDay DateTime @db.Date // finished_day: تاريخ التسليم
+
+  isPrepare  Boolean @default(false)
+  isPriced   Boolean @default(false)
+  isWorked   Boolean @default(false)
+  isReceived Boolean @default(false)
+  isPrinted  Boolean @default(false)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  customer   Customer     @relation(fields: [customerId], references: [id])
+  work       Work?        @relation(fields: [workId], references: [id])
+  sheets     CardSheet[]
+  pricing    CardPricing?
+  deliveries Delivery[]
+  moves      SheetMove[]
+
+  @@index([kind])
+  @@index([customerId])
+  @@index([finishedDay])
+  @@index([isPriced, isWorked, isReceived])
+  @@map("cards")
+}
+
+/// سطور الألواح داخل البطاقة — tb_order_content / tb_various_content
+model CardSheet {
+  id     BigInt @id @default(autoincrement())
+  cardId BigInt
+  sheetId BigInt
+
+  /// عدد الألواح المسحوبة من المخزن (أو الأطباق في النشرة)
+  quantity Int
+
+  /// سعر البيع المُدخل في شاشة التسعير لهذا السطر
+  salePrice Decimal @default(0) @db.Decimal(14, 4)
+
+  /// لقطة محفوظة من حساب التفصيل وقت إضافة السطر
+  tafsel       Int     @default(0)
+  wastePercent Int     @default(0)
+  weightKg     Decimal @default(0) @db.Decimal(12, 3)
+
+  createdAt DateTime @default(now())
+
+  card  Card  @relation(fields: [cardId], references: [id], onDelete: Cascade)
+  sheet Sheet @relation(fields: [sheetId], references: [id])
+
+  @@unique([cardId, sheetId]) // الأصل كان يمنع التكرار برسالة في الواجهة فقط
+  @@index([sheetId])
+  @@map("card_sheets")
+}
+
+/// بنود التسعير — tb_price_order / tb_price_various (19 بنداً لكل بطاقة)
+model CardPricing {
+  cardId BigInt @id
+
+  colorPrice1 Decimal @default(0) @db.Decimal(14, 4)
+  colorPrice2 Decimal @default(0) @db.Decimal(14, 4)
+  colorPrice3 Decimal @default(0) @db.Decimal(14, 4)
+
+  uvPrice   Decimal @default(0) @db.Decimal(14, 4)
+  matPrice  Decimal @default(0) @db.Decimal(14, 4)
+  lamPrice  Decimal @default(0) @db.Decimal(14, 4)
+  notePrice Decimal @default(0) @db.Decimal(14, 4)
+  harari    Decimal @default(0) @db.Decimal(14, 4)
+  bals      Decimal @default(0) @db.Decimal(14, 4)
+  kharez    Decimal @default(0) @db.Decimal(14, 4)
+  tagmea    Decimal @default(0) @db.Decimal(14, 4)
+  lask      Decimal @default(0) @db.Decimal(14, 4)
+  tarkem    Decimal @default(0) @db.Decimal(14, 4)
+
+  // التحضير الطباعي
+  sormPrice Decimal @default(0) @db.Decimal(14, 4)
+  sormNum   Decimal @default(0) @db.Decimal(14, 4)
+  gtoPrice  Decimal @default(0) @db.Decimal(14, 4)
+  gtoNum    Decimal @default(0) @db.Decimal(14, 4)
+  kleshi    Decimal @default(0) @db.Decimal(14, 4)
+  kalep     Decimal @default(0) @db.Decimal(14, 4)
+
+  /// مجاميع محفوظة — لم تكن مخزَّنة في الأصل، كانت تُحسب في الشاشة كل مرة
+  runningTotal  Decimal @default(0) @db.Decimal(16, 4)
+  prepressTotal Decimal @default(0) @db.Decimal(16, 4)
+  unitPrice     Decimal @default(0) @db.Decimal(16, 4)
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+
+  @@map("card_pricing")
+}
+
+/// وصولات التسليم — tb_recieve_order
+model Delivery {
+  id     BigInt @id @default(autoincrement())
+  cardId BigInt
+
+  /// رقم التسليم — tb_recieve_order.NO
+  number String?  @db.VarChar(50)
+  amount Int
+  /// محتوى الطرد الواحد — tb_recieve_order.inside
+  inside Int      @default(0)
+  date   DateTime @db.Date
+  note   String   @default("")
+
+  createdAt DateTime @default(now())
+  updatedAt DateTime @updatedAt
+
+  card Card @relation(fields: [cardId], references: [id], onDelete: Cascade)
+
+  @@index([cardId])
+  @@map("deliveries")
+}
+
+enum SheetMoveReason {
+  /// خصم عند حفظ سطر في بطاقة
+  CARD_CONSUME
+  /// إعادة عند حذف البطاقة أو حذف سطر منها
+  CARD_RELEASE
+  /// إدخال دفعة ألواح جديدة
+  PURCHASE
+  /// تعديل يدوي على المخزون
+  ADJUSTMENT
+}
+
+/// سجل حركة المخزون — بديل منظَّم لملف Operation.txt النصّي في الأصل
+model SheetMove {
+  id        BigInt          @id @default(autoincrement())
+  sheetId   BigInt
+  cardId    BigInt?
+  reason    SheetMoveReason
+  /// سالب = خصم، موجب = إضافة
+  delta     Int
+  balance   Int
+  note      String          @default("")
+  createdAt DateTime        @default(now())
+
+  sheet Sheet @relation(fields: [sheetId], references: [id], onDelete: Cascade)
+  card  Card? @relation(fields: [cardId], references: [id], onDelete: SetNull)
+
+  @@index([sheetId])
+  @@index([cardId])
+  @@map("sheet_moves")
+}

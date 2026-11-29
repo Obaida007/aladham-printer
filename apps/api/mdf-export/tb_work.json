@@ -1,0 +1,6302 @@
+﻿[
+    {
+        "id":  10,
+        "customer_id":  1,
+        "name":  "اميكاسين500 امبول 5أمبولات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  11,
+        "customer_id":  1,
+        "name":  "اميكاسين100 امبول 5أمبولات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  12,
+        "customer_id":  1,
+        "name":  "كافيت كبار امبول 5أمبولات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  13,
+        "customer_id":  1,
+        "name":  "كافيت أطفال امبول 5أمبولات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  14,
+        "customer_id":  1,
+        "name":  "رانتان امبول5أمبولات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  16,
+        "customer_id":  1,
+        "name":  "جنتاسين20 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  52,
+        "customer_id":  1,
+        "name":  "اتراكوريوم امبول",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  2,
+        "bals":  false
+    },
+    {
+        "id":  53,
+        "customer_id":  1,
+        "name":  "هيامول 5مل امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  2,
+        "bals":  false
+    },
+    {
+        "id":  54,
+        "customer_id":  1,
+        "name":  "بامباسول 5مل امبول",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  2,
+        "bals":  false
+    },
+    {
+        "id":  55,
+        "customer_id":  1,
+        "name":  "دوبامين 5مل امبول",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  2,
+        "bals":  false
+    },
+    {
+        "id":  56,
+        "customer_id":  1,
+        "name":  "ميوستغمين2,5 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  2,
+        "bals":  false
+    },
+    {
+        "id":  57,
+        "customer_id":  1,
+        "name":  "ميغلوم5مل امبول",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  2,
+        "bals":  false
+    },
+    {
+        "id":  58,
+        "customer_id":  1,
+        "name":  "هيامول بلص امبول",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  60,
+        "customer_id":  1,
+        "name":  "ديلونيد أقراص  30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  6,
+        "bals":  false
+    },
+    {
+        "id":  61,
+        "customer_id":  1,
+        "name":  "ديكلون75",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  7,
+        "bals":  false
+    },
+    {
+        "id":  62,
+        "customer_id":  1,
+        "name":  "ديكلون75",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  8,
+        "bals":  false
+    },
+    {
+        "id":  64,
+        "customer_id":  1,
+        "name":  "ميوستغمين0,5",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  9,
+        "bals":  false
+    },
+    {
+        "id":  66,
+        "customer_id":  1,
+        "name":  "هياتازيم1غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  11,
+        "bals":  false
+    },
+    {
+        "id":  68,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم0,5",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  11,
+        "bals":  false
+    },
+    {
+        "id":  69,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم1",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  11,
+        "bals":  false
+    },
+    {
+        "id":  71,
+        "customer_id":  1,
+        "name":  "هياتازيم0,5",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  12,
+        "bals":  false
+    },
+    {
+        "id":  74,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم1",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  75,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم0,5",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  76,
+        "customer_id":  1,
+        "name":  "ليدوكائين%1",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  77,
+        "customer_id":  1,
+        "name":  "ليددوكائين%2",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  78,
+        "customer_id":  1,
+        "name":  "إيترانكس 10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  15,
+        "bals":  false
+    },
+    {
+        "id":  79,
+        "customer_id":  1,
+        "name":  "إيترانكس 20قرص",
+        "uv":  2,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  16,
+        "bals":  false
+    },
+    {
+        "id":  80,
+        "customer_id":  1,
+        "name":  "زينكول  20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  16,
+        "bals":  false
+    },
+    {
+        "id":  81,
+        "customer_id":  1,
+        "name":  "بيتاكسام500  20كبسولة افغانستان",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  17,
+        "bals":  false
+    },
+    {
+        "id":  82,
+        "customer_id":  1,
+        "name":  "مونوكسام500 20كبسولة افغانستان",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  17,
+        "bals":  false
+    },
+    {
+        "id":  83,
+        "customer_id":  1,
+        "name":  "كلوكسام500 20 افغانستان",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  17,
+        "bals":  false
+    },
+    {
+        "id":  84,
+        "customer_id":  1,
+        "name":  "لينكومايسين500 12كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  18,
+        "bals":  false
+    },
+    {
+        "id":  85,
+        "customer_id":  1,
+        "name":  "اموكسام500 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  86,
+        "customer_id":  1,
+        "name":  "أنتي دول 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  87,
+        "customer_id":  1,
+        "name":  "أنتي دول فورت 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  88,
+        "customer_id":  1,
+        "name":  "سلدين20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  89,
+        "customer_id":  1,
+        "name":  "سينارزين75 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  90,
+        "customer_id":  1,
+        "name":  "ميبرازول20    20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  91,
+        "customer_id":  1,
+        "name":  "ميبرازول40  20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  92,
+        "customer_id":  1,
+        "name":  "نيسان250 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  93,
+        "customer_id":  1,
+        "name":  "نيسان500 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  94,
+        "customer_id":  1,
+        "name":  "نوفات 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  95,
+        "customer_id":  1,
+        "name":  "ستاتيستات2020كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  96,
+        "customer_id":  1,
+        "name":  "ستاتيستات40 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  97,
+        "customer_id":  1,
+        "name":  "هريماكس20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  98,
+        "customer_id":  1,
+        "name":  "ايزونترا20 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  100,
+        "customer_id":  1,
+        "name":  "ايتامبي400 30قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  102,
+        "customer_id":  1,
+        "name":  "تروكسي فين 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  105,
+        "customer_id":  1,
+        "name":  "كلوكسام500  250 كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  21,
+        "bals":  false
+    },
+    {
+        "id":  106,
+        "customer_id":  1,
+        "name":  " فيغرامكس50 4قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  23,
+        "bals":  false
+    },
+    {
+        "id":  107,
+        "customer_id":  1,
+        "name":  "فيغرامكس100 4قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  23,
+        "bals":  false
+    },
+    {
+        "id":  108,
+        "customer_id":  1,
+        "name":  "إيترانكس 4قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  23,
+        "bals":  false
+    },
+    {
+        "id":  112,
+        "customer_id":  1,
+        "name":  "اوندال4 اقراص10قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  26,
+        "bals":  false
+    },
+    {
+        "id":  113,
+        "customer_id":  1,
+        "name":  "اوندال8 اقراص10قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  26,
+        "bals":  false
+    },
+    {
+        "id":  114,
+        "customer_id":  1,
+        "name":  "ارغولين اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  115,
+        "customer_id":  1,
+        "name":  "ديكلون100 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  116,
+        "customer_id":  1,
+        "name":  "دوبال-م اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  117,
+        "customer_id":  1,
+        "name":  "سوبر5 اقراص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  118,
+        "customer_id":  1,
+        "name":  "سيلاجيل اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  119,
+        "customer_id":  1,
+        "name":  "سينارزين25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  120,
+        "customer_id":  1,
+        "name":  "كابتوفين25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  121,
+        "customer_id":  1,
+        "name":  "كابتوفين50 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  122,
+        "customer_id":  1,
+        "name":  "كولشيسين اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  123,
+        "customer_id":  1,
+        "name":  "لوريلو اقراص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  124,
+        "customer_id":  1,
+        "name":  "لازين اقراص20قرص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  125,
+        "customer_id":  1,
+        "name":  "نيودول اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  126,
+        "customer_id":  1,
+        "name":  "هيابوكسيد اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  127,
+        "customer_id":  1,
+        "name":  "هيانيل اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  128,
+        "customer_id":  1,
+        "name":  "دوبال فورت اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  129,
+        "customer_id":  1,
+        "name":  "كوردان اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  130,
+        "customer_id":  1,
+        "name":  "بيزورات10 اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  131,
+        "customer_id":  1,
+        "name":  "كابتوبلس50/25 اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  132,
+        "customer_id":  1,
+        "name":  "ريمول اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  133,
+        "customer_id":  1,
+        "name":  "باراميت اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  134,
+        "customer_id":  1,
+        "name":  "كيرول25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  136,
+        "customer_id":  1,
+        "name":  "دولوكسيكام اقراص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  137,
+        "customer_id":  1,
+        "name":  "باراميت",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  138,
+        "customer_id":  1,
+        "name":  "هياسيللين500000",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  139,
+        "customer_id":  1,
+        "name":  "هيانيل تصدير حجم صغير20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  31,
+        "bals":  false
+    },
+    {
+        "id":  141,
+        "customer_id":  1,
+        "name":  "ستاتيستات80 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  32,
+        "bals":  false
+    },
+    {
+        "id":  142,
+        "customer_id":  1,
+        "name":  "رانتان 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  32,
+        "bals":  false
+    },
+    {
+        "id":  143,
+        "customer_id":  1,
+        "name":  "فيتا3 30 مضغوطة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  33,
+        "bals":  false
+    },
+    {
+        "id":  145,
+        "customer_id":  1,
+        "name":  "فالبرون500 40قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  37,
+        "bals":  false
+    },
+    {
+        "id":  146,
+        "customer_id":  1,
+        "name":  "فالبرون200 40قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  36,
+        "bals":  false
+    },
+    {
+        "id":  147,
+        "customer_id":  1,
+        "name":  "اوغماسيل1000 اقراص6قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  42,
+        "bals":  false
+    },
+    {
+        "id":  148,
+        "customer_id":  1,
+        "name":  "اوغماسيل1000 10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  43,
+        "bals":  false
+    },
+    {
+        "id":  149,
+        "customer_id":  1,
+        "name":  "اوغماسيل625 10قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  43,
+        "bals":  false
+    },
+    {
+        "id":  150,
+        "customer_id":  1,
+        "name":  "ايبتون اقراص50قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  38,
+        "bals":  false
+    },
+    {
+        "id":  151,
+        "customer_id":  1,
+        "name":  "دياجوكسين اقراص50قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  38,
+        "bals":  false
+    },
+    {
+        "id":  152,
+        "customer_id":  1,
+        "name":  "هياليبسين",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  44,
+        "bals":  false
+    },
+    {
+        "id":  153,
+        "customer_id":  1,
+        "name":  "بولي كورت مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  154,
+        "customer_id":  1,
+        "name":  "بولي ميسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  155,
+        "customer_id":  1,
+        "name":  "فوسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  156,
+        "customer_id":  1,
+        "name":  "ايزون مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  157,
+        "customer_id":  1,
+        "name":  "اريترومايسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  167,
+        "customer_id":  1,
+        "name":  "نيستاغرام مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  168,
+        "customer_id":  1,
+        "name":  "نيستاغرام كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  169,
+        "customer_id":  1,
+        "name":  "فوسين مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  170,
+        "customer_id":  1,
+        "name":  "فوسين كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  171,
+        "customer_id":  1,
+        "name":  "درموتان مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  172,
+        "customer_id":  1,
+        "name":  "درموتان كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  173,
+        "customer_id":  1,
+        "name":  "ادرمين كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  174,
+        "customer_id":  1,
+        "name":  "بانتون كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  175,
+        "customer_id":  1,
+        "name":  "غليبروكت كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  176,
+        "customer_id":  1,
+        "name":  "ديكلون جل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  177,
+        "customer_id":  1,
+        "name":  "هياميتازون مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  178,
+        "customer_id":  1,
+        "name":  "هياميتازون كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  179,
+        "customer_id":  1,
+        "name":  "نيودرم مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  180,
+        "customer_id":  1,
+        "name":  "نيودرم كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  181,
+        "customer_id":  1,
+        "name":  "مومي ديرم مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  182,
+        "customer_id":  1,
+        "name":  "مومي ديرم كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  183,
+        "customer_id":  1,
+        "name":  "نيستاغرام مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  41,
+        "bals":  false
+    },
+    {
+        "id":  184,
+        "customer_id":  1,
+        "name":  "نيستاغرام كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  41,
+        "bals":  false
+    },
+    {
+        "id":  185,
+        "customer_id":  1,
+        "name":  "هادي كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  41,
+        "bals":  false
+    },
+    {
+        "id":  186,
+        "customer_id":  1,
+        "name":  "كروتال كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  41,
+        "bals":  false
+    },
+    {
+        "id":  187,
+        "customer_id":  1,
+        "name":  "منتولي كريم",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  41,
+        "bals":  false
+    },
+    {
+        "id":  189,
+        "customer_id":  1,
+        "name":  "بولي سان جل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  46,
+        "bals":  false
+    },
+    {
+        "id":  190,
+        "customer_id":  1,
+        "name":  "ديكلون12,5  10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  191,
+        "customer_id":  1,
+        "name":  "ديكلون25  10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  192,
+        "customer_id":  1,
+        "name":  "ديكلون50 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  193,
+        "customer_id":  1,
+        "name":  "ديكلون100 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  194,
+        "customer_id":  1,
+        "name":  "انتي دول 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  195,
+        "customer_id":  1,
+        "name":  "بيرول-د 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  196,
+        "customer_id":  1,
+        "name":  "بيرول 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  197,
+        "customer_id":  1,
+        "name":  "نيودول 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  47,
+        "bals":  false
+    },
+    {
+        "id":  198,
+        "customer_id":  1,
+        "name":  "ميسالازين 12 تحميلة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  199,
+        "customer_id":  1,
+        "name":  "غليبروكت 12 تحميلة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  200,
+        "customer_id":  1,
+        "name":  "سبازمولين صغار 12تحميلة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  201,
+        "customer_id":  1,
+        "name":  "سبازمولين كبار 12 تحميلة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  202,
+        "customer_id":  1,
+        "name":  "ارغولين 12 تحميلة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  203,
+        "customer_id":  1,
+        "name":  "فيبرامول صغار 12 تحميلة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  204,
+        "customer_id":  1,
+        "name":  "فيبرامول كبار 12 تحميلة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  48,
+        "bals":  false
+    },
+    {
+        "id":  229,
+        "customer_id":  1,
+        "name":  "اوغماسيل فورت 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  50,
+        "bals":  false
+    },
+    {
+        "id":  230,
+        "customer_id":  1,
+        "name":  "اوغماسيل 312,5 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  50,
+        "bals":  false
+    },
+    {
+        "id":  231,
+        "customer_id":  1,
+        "name":  "اوغماسيل 156,25 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  50,
+        "bals":  false
+    },
+    {
+        "id":  232,
+        "customer_id":  1,
+        "name":  "بيتاكسام250  60مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  51,
+        "bals":  false
+    },
+    {
+        "id":  234,
+        "customer_id":  1,
+        "name":  "هياتوس 100مل شراب كبار",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  52,
+        "bals":  false
+    },
+    {
+        "id":  235,
+        "customer_id":  1,
+        "name":  "هيامول 100مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  52,
+        "bals":  false
+    },
+    {
+        "id":  236,
+        "customer_id":  1,
+        "name":  "هيابكت100مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  52,
+        "bals":  false
+    },
+    {
+        "id":  237,
+        "customer_id":  1,
+        "name":  "لوريلو 100مل اطفال شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  52,
+        "bals":  false
+    },
+    {
+        "id":  238,
+        "customer_id":  1,
+        "name":  "نيسان100مل اطفال شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  52,
+        "bals":  false
+    },
+    {
+        "id":  239,
+        "customer_id":  1,
+        "name":  "سيبروفلوكساسين فيال100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  53,
+        "bals":  false
+    },
+    {
+        "id":  240,
+        "customer_id":  1,
+        "name":  "ميترونيدازول فيال 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  53,
+        "bals":  false
+    },
+    {
+        "id":  241,
+        "customer_id":  1,
+        "name":  "مانيتول فيال100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  53,
+        "bals":  false
+    },
+    {
+        "id":  242,
+        "customer_id":  1,
+        "name":  "كلوكسام250 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  243,
+        "customer_id":  1,
+        "name":  "هيافوريل 60مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  244,
+        "customer_id":  1,
+        "name":  "اوغماسيل312,5 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  245,
+        "customer_id":  1,
+        "name":  "اوغماسيل156,25 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  246,
+        "customer_id":  1,
+        "name":  "تريام كورت 1أمبولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  55,
+        "bals":  false
+    },
+    {
+        "id":  247,
+        "customer_id":  1,
+        "name":  "بيتا كورت 1أمبولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  55,
+        "bals":  false
+    },
+    {
+        "id":  248,
+        "customer_id":  1,
+        "name":  "تريام كورت ا أمبولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  56,
+        "bals":  false
+    },
+    {
+        "id":  249,
+        "customer_id":  1,
+        "name":  "بيتا كورت 1أمبولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  56,
+        "bals":  false
+    },
+    {
+        "id":  250,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد200 6قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  57,
+        "bals":  false
+    },
+    {
+        "id":  251,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد400  6قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  57,
+        "bals":  false
+    },
+    {
+        "id":  252,
+        "customer_id":  2,
+        "name":  "ميدي-فلو 10كبسولات",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  57,
+        "bals":  false
+    },
+    {
+        "id":  253,
+        "customer_id":  2,
+        "name":  "كولدفري ن/ط 10كبسولات",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  58,
+        "bals":  false
+    },
+    {
+        "id":  254,
+        "customer_id":  2,
+        "name":  "زينيستات 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  59,
+        "bals":  false
+    },
+    {
+        "id":  255,
+        "customer_id":  2,
+        "name":  "كولدفري20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  59,
+        "bals":  false
+    },
+    {
+        "id":  256,
+        "customer_id":  2,
+        "name":  "اسبيريكس8120قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  60,
+        "bals":  false
+    },
+    {
+        "id":  257,
+        "customer_id":  2,
+        "name":  "غاباميد40020 محفظة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  60,
+        "bals":  false
+    },
+    {
+        "id":  258,
+        "customer_id":  2,
+        "name":  "غاباميد 300 20 محفظة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  60,
+        "bals":  false
+    },
+    {
+        "id":  261,
+        "customer_id":  2,
+        "name":  "اسبيريكس81 30قرص ن/ط",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  262,
+        "customer_id":  2,
+        "name":  "غاباميد100 ن/ط",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  263,
+        "customer_id":  2,
+        "name":  "سيبال",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  264,
+        "customer_id":  2,
+        "name":  "اولتراكود",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  265,
+        "customer_id":  2,
+        "name":  "ديكافيتامين",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  266,
+        "customer_id":  2,
+        "name":  "تولميد",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  267,
+        "customer_id":  2,
+        "name":  "فيراميد400",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  268,
+        "customer_id":  2,
+        "name":  "اندوميد75 مديد",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  269,
+        "customer_id":  2,
+        "name":  "اسي برام 20/10",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  270,
+        "customer_id":  2,
+        "name":  "ريسبيريدين 4",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  271,
+        "customer_id":  2,
+        "name":  "ترانكوميد",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  272,
+        "customer_id":  2,
+        "name":  "زينيستات ن/ط 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  273,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد200 6محافظ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  274,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد400 6محافظ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  275,
+        "customer_id":  2,
+        "name":  "سيفادروكس250 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  276,
+        "customer_id":  2,
+        "name":  "سيفادروكس500 20كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  277,
+        "customer_id":  2,
+        "name":  "سينغوميد5 اطفال10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  64,
+        "bals":  false
+    },
+    {
+        "id":  278,
+        "customer_id":  2,
+        "name":  "سنغوميد10 كبار10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  64,
+        "bals":  false
+    },
+    {
+        "id":  279,
+        "customer_id":  2,
+        "name":  "كلارامكس10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  64,
+        "bals":  false
+    },
+    {
+        "id":  280,
+        "customer_id":  2,
+        "name":  "ميتيدين150 10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  64,
+        "bals":  false
+    },
+    {
+        "id":  281,
+        "customer_id":  2,
+        "name":  "ديكساجيكس10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  64,
+        "bals":  false
+    },
+    {
+        "id":  282,
+        "customer_id":  2,
+        "name":  "دي-نيدازول اقراص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  283,
+        "customer_id":  2,
+        "name":  "دولوبسكوميد اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  284,
+        "customer_id":  2,
+        "name":  "الكتون100 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  285,
+        "customer_id":  2,
+        "name":  "الكتون50 اقراص10قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  286,
+        "customer_id":  2,
+        "name":  "كيتوفين مديد",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  287,
+        "customer_id":  2,
+        "name":  "ميداكس20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  288,
+        "customer_id":  2,
+        "name":  "ايرغوميد اقراص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  29,
+        "bals":  false
+    },
+    {
+        "id":  289,
+        "customer_id":  2,
+        "name":  "الكتون25 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  65,
+        "bals":  false
+    },
+    {
+        "id":  290,
+        "customer_id":  2,
+        "name":  "فولتاميد50 10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  65,
+        "bals":  false
+    },
+    {
+        "id":  291,
+        "customer_id":  2,
+        "name":  "بوسكوميد20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  65,
+        "bals":  false
+    },
+    {
+        "id":  292,
+        "customer_id":  2,
+        "name":  "امبروكسول-ميديكو20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  65,
+        "bals":  false
+    },
+    {
+        "id":  298,
+        "customer_id":  2,
+        "name":  "استوميد أقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  66,
+        "bals":  false
+    },
+    {
+        "id":  299,
+        "customer_id":  2,
+        "name":  "باسبيران اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  66,
+        "bals":  false
+    },
+    {
+        "id":  300,
+        "customer_id":  2,
+        "name":  "كابتوميد اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  66,
+        "bals":  false
+    },
+    {
+        "id":  301,
+        "customer_id":  2,
+        "name":  "نيستاميد اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  66,
+        "bals":  false
+    },
+    {
+        "id":  302,
+        "customer_id":  2,
+        "name":  "الليرجيكس",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  66,
+        "bals":  false
+    },
+    {
+        "id":  303,
+        "customer_id":  2,
+        "name":  "برومكسين اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  66,
+        "bals":  false
+    },
+    {
+        "id":  304,
+        "customer_id":  2,
+        "name":  "ديكساميد0,5 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  67,
+        "bals":  false
+    },
+    {
+        "id":  305,
+        "customer_id":  2,
+        "name":  "ديكساميد1,5 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  67,
+        "bals":  false
+    },
+    {
+        "id":  306,
+        "customer_id":  2,
+        "name":  "الكتون25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  67,
+        "bals":  false
+    },
+    {
+        "id":  307,
+        "customer_id":  2,
+        "name":  "باسبيران اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  67,
+        "bals":  false
+    },
+    {
+        "id":  308,
+        "customer_id":  2,
+        "name":  "كونوزيد25/5اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  67,
+        "bals":  false
+    },
+    {
+        "id":  309,
+        "customer_id":  3,
+        "name":  "سيبروهبتادين  اقراص ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  67,
+        "bals":  false
+    },
+    {
+        "id":  310,
+        "customer_id":  2,
+        "name":  "ميتيدين250 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  68,
+        "bals":  false
+    },
+    {
+        "id":  311,
+        "customer_id":  2,
+        "name":  "ميتيدين150 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  68,
+        "bals":  false
+    },
+    {
+        "id":  312,
+        "customer_id":  2,
+        "name":  "تولوكس احمر 20حب مص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  69,
+        "bals":  false
+    },
+    {
+        "id":  313,
+        "customer_id":  2,
+        "name":  "كلارامكس 30قرص اقراص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  70,
+        "bals":  false
+    },
+    {
+        "id":  314,
+        "customer_id":  2,
+        "name":  "اولتراكود30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  71,
+        "bals":  false
+    },
+    {
+        "id":  315,
+        "customer_id":  2,
+        "name":  "يوريزول اقراص30قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  72,
+        "bals":  false
+    },
+    {
+        "id":  316,
+        "customer_id":  2,
+        "name":  "كيتوفين30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  72,
+        "bals":  false
+    },
+    {
+        "id":  318,
+        "customer_id":  2,
+        "name":  "يوريزول100 30قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  74,
+        "bals":  false
+    },
+    {
+        "id":  319,
+        "customer_id":  1,
+        "name":  "هيامول اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  75,
+        "bals":  false
+    },
+    {
+        "id":  320,
+        "customer_id":  2,
+        "name":  "دولوبسكوميد اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  75,
+        "bals":  false
+    },
+    {
+        "id":  321,
+        "customer_id":  2,
+        "name":  "اولترامول اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  75,
+        "bals":  false
+    },
+    {
+        "id":  322,
+        "customer_id":  2,
+        "name":  "ابو سترونغ4قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  76,
+        "bals":  false
+    },
+    {
+        "id":  323,
+        "customer_id":  2,
+        "name":  "بروكتوسينولون مرهم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  77,
+        "bals":  false
+    },
+    {
+        "id":  324,
+        "customer_id":  2,
+        "name":  "فولتاميد جل استحلابي 50غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  77,
+        "bals":  false
+    },
+    {
+        "id":  325,
+        "customer_id":  2,
+        "name":  " بولي ديرم كريم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  77,
+        "bals":  false
+    },
+    {
+        "id":  326,
+        "customer_id":  2,
+        "name":  "اولتراديكس ج40غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  77,
+        "bals":  false
+    },
+    {
+        "id":  328,
+        "customer_id":  1,
+        "name":  "ادرينالين امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  329,
+        "customer_id":  1,
+        "name":  "ديكلون 75 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  330,
+        "customer_id":  1,
+        "name":  "ديكلون بلس امبول",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  331,
+        "customer_id":  1,
+        "name":  "سبازمون امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  332,
+        "customer_id":  1,
+        "name":  "سالبون امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  333,
+        "customer_id":  1,
+        "name":  "نيودول امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  334,
+        "customer_id":  1,
+        "name":  "فينوباربيتال امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  335,
+        "customer_id":  1,
+        "name":  "جنتاسين40 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  336,
+        "customer_id":  1,
+        "name":  "جنتاسين80 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  337,
+        "customer_id":  1,
+        "name":  "الليرغال امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  338,
+        "customer_id":  1,
+        "name":  "اوندال امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  339,
+        "customer_id":  1,
+        "name":  "تريام كورت امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  340,
+        "customer_id":  1,
+        "name":  "هيامول امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  341,
+        "customer_id":  1,
+        "name":  "ارغومين امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  342,
+        "customer_id":  1,
+        "name":  "سلدين امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  343,
+        "customer_id":  1,
+        "name":  "ديالين امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  344,
+        "customer_id":  1,
+        "name":  "بروميكسان امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  345,
+        "customer_id":  1,
+        "name":  "توبراسين20 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  346,
+        "customer_id":  1,
+        "name":  "توبراسين40 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  347,
+        "customer_id":  1,
+        "name":  "توبراسين80 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  348,
+        "customer_id":  1,
+        "name":  "كيتونيد100 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  349,
+        "customer_id":  1,
+        "name":  "هيادول5 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  351,
+        "customer_id":  1,
+        "name":  "هيمازون امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  352,
+        "customer_id":  1,
+        "name":  "هيستال امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  353,
+        "customer_id":  1,
+        "name":  "لازين امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  354,
+        "customer_id":  1,
+        "name":  "ميوستغمين0,5 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  355,
+        "customer_id":  1,
+        "name":  "بانتون امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  356,
+        "customer_id":  1,
+        "name":  "بريدنيزول25 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  357,
+        "customer_id":  1,
+        "name":  "سيلو امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  358,
+        "customer_id":  1,
+        "name":  "لينكومايسين300 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  359,
+        "customer_id":  1,
+        "name":  "لينكومايسين600 امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  360,
+        "customer_id":  1,
+        "name":  "كوردان امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  361,
+        "customer_id":  1,
+        "name":  "ميتاميد امبول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  4,
+        "bals":  false
+    },
+    {
+        "id":  362,
+        "customer_id":  1,
+        "name":  "فيتا3 اقراص  5امبولات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  6,
+        "bals":  false
+    },
+    {
+        "id":  368,
+        "customer_id":  1,
+        "name":  "ايزودول اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  369,
+        "customer_id":  1,
+        "name":  "بريدنيزول20 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  370,
+        "customer_id":  1,
+        "name":  "بريدنيزول5 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  372,
+        "customer_id":  1,
+        "name":  "تريبتوفين10 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  373,
+        "customer_id":  1,
+        "name":  "تريبتوفين25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  374,
+        "customer_id":  1,
+        "name":  "تريبتوفين50 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  376,
+        "customer_id":  1,
+        "name":  "دوسبافين اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  73,
+        "bals":  false
+    },
+    {
+        "id":  377,
+        "customer_id":  1,
+        "name":  "زاديفين اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  378,
+        "customer_id":  1,
+        "name":  "كرتون 2مل ×100 امبولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  9,
+        "bals":  false
+    },
+    {
+        "id":  379,
+        "customer_id":  1,
+        "name":  "هيافون كبسول 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  19,
+        "bals":  false
+    },
+    {
+        "id":  381,
+        "customer_id":  1,
+        "name":  "سولينو كبسول 20كبسولة افغانستان",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  17,
+        "bals":  false
+    },
+    {
+        "id":  382,
+        "customer_id":  1,
+        "name":  "هياسيف0,5",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  11,
+        "bals":  false
+    },
+    {
+        "id":  383,
+        "customer_id":  1,
+        "name":  "هياسيف1",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  11,
+        "bals":  false
+    },
+    {
+        "id":  384,
+        "customer_id":  2,
+        "name":  "توبراميد 0,3% 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  80,
+        "bals":  false
+    },
+    {
+        "id":  385,
+        "customer_id":  2,
+        "name":  "تيريز 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  80,
+        "bals":  false
+    },
+    {
+        "id":  386,
+        "customer_id":  2,
+        "name":  "ديكساميد10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  80,
+        "bals":  false
+    },
+    {
+        "id":  387,
+        "customer_id":  2,
+        "name":  "فلورا-ت 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  80,
+        "bals":  false
+    },
+    {
+        "id":  388,
+        "customer_id":  2,
+        "name":  "نافانتان 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  80,
+        "bals":  false
+    },
+    {
+        "id":  389,
+        "customer_id":  2,
+        "name":  "نازوميد200 6بويضات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  81,
+        "bals":  false
+    },
+    {
+        "id":  390,
+        "customer_id":  1,
+        "name":  "ديكلون جل السعودية  30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  82,
+        "bals":  false
+    },
+    {
+        "id":  391,
+        "customer_id":  2,
+        "name":  "برونتو كريم 5غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  82,
+        "bals":  false
+    },
+    {
+        "id":  392,
+        "customer_id":  2,
+        "name":  "جنتاميسين 0,3كريم 30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  82,
+        "bals":  false
+    },
+    {
+        "id":  393,
+        "customer_id":  2,
+        "name":  "جنتاميسين 0.3مرهم 30 غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  82,
+        "bals":  false
+    },
+    {
+        "id":  394,
+        "customer_id":  2,
+        "name":  "ليدوجل30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  82,
+        "bals":  false
+    },
+    {
+        "id":  395,
+        "customer_id":  2,
+        "name":  "اولتراديكس-ج مرهم20غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  396,
+        "customer_id":  2,
+        "name":  "بروكتو سينولون مرهم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  397,
+        "customer_id":  2,
+        "name":  "بروكتو سينولون كريم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  398,
+        "customer_id":  2,
+        "name":  "بلسم الالام كريم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  399,
+        "customer_id":  2,
+        "name":  "بولي ديرم كريم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  400,
+        "customer_id":  2,
+        "name":  "جنتاميسين ميديكو0,3%20غ ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  401,
+        "customer_id":  2,
+        "name":  "جنتاميسين ميديكو0,3%مرهم 20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  402,
+        "customer_id":  2,
+        "name":  "سالي سينولون مرهم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  403,
+        "customer_id":  2,
+        "name":  "سينولون-ن كريم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  404,
+        "customer_id":  2,
+        "name":  "فيراميد كريم20غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  405,
+        "customer_id":  2,
+        "name":  "كليندامايسين جل20غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  406,
+        "customer_id":  2,
+        "name":  "ميكوميد كريم20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  408,
+        "customer_id":  2,
+        "name":  "نيستاميد بلس كريم20غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  83,
+        "bals":  false
+    },
+    {
+        "id":  409,
+        "customer_id":  1,
+        "name":  "ايزونترا 10 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  410,
+        "customer_id":  1,
+        "name":  "ايزونترا20 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  411,
+        "customer_id":  1,
+        "name":  "ايتامبي100 اقراص30قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  412,
+        "customer_id":  1,
+        "name":  "تيوريل10 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  413,
+        "customer_id":  1,
+        "name":  "تيوريل 25 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  414,
+        "customer_id":  1,
+        "name":  "تيوريل 100 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  415,
+        "customer_id":  1,
+        "name":  "فينال25 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  416,
+        "customer_id":  1,
+        "name":  "فينال50 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  417,
+        "customer_id":  1,
+        "name":  "هيانترا 10 اقراص30قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  418,
+        "customer_id":  1,
+        "name":  "هيانترا20 اقراص30قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  419,
+        "customer_id":  1,
+        "name":  "هيادول0,5اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  420,
+        "customer_id":  1,
+        "name":  "هيادول1,5 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  421,
+        "customer_id":  1,
+        "name":  "هيادول5 اقراص30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  28,
+        "bals":  false
+    },
+    {
+        "id":  422,
+        "customer_id":  1,
+        "name":  "اماركس4 اقراص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  423,
+        "customer_id":  1,
+        "name":  "كيرول6,25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  424,
+        "customer_id":  1,
+        "name":  "كيرول12,5 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  425,
+        "customer_id":  1,
+        "name":  "كيرول3,125 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  426,
+        "customer_id":  1,
+        "name":  "كابتوبلس15/50اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  427,
+        "customer_id":  1,
+        "name":  "كايتوبلس25/25 اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  428,
+        "customer_id":  1,
+        "name":  "هياديبين 2,5اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  429,
+        "customer_id":  1,
+        "name":  "هياديبين 5 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  430,
+        "customer_id":  1,
+        "name":  "لوريلو اقراص10قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  26,
+        "bals":  false
+    },
+    {
+        "id":  431,
+        "customer_id":  1,
+        "name":  "كلوكسام 500   500كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  84,
+        "bals":  false
+    },
+    {
+        "id":  432,
+        "customer_id":  1,
+        "name":  "هياميسين اقراص 16 قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  85,
+        "bals":  false
+    },
+    {
+        "id":  433,
+        "customer_id":  1,
+        "name":  "  زيمال اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  434,
+        "customer_id":  1,
+        "name":  "بيرول اقراص 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  435,
+        "customer_id":  1,
+        "name":  "افيلوكسين اقراص 5قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  436,
+        "customer_id":  1,
+        "name":  "هياسيللين 1000000اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  437,
+        "customer_id":  2,
+        "name":  "ميتيدين 300 اقراص 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  438,
+        "customer_id":  2,
+        "name":  "زينيستات قرص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  439,
+        "customer_id":  2,
+        "name":  "كفيليكسين 20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  440,
+        "customer_id":  2,
+        "name":  "فولميد بلس 20مجفظة",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  441,
+        "customer_id":  2,
+        "name":  "لانزوميد  20كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  446,
+        "customer_id":  2,
+        "name":  "كابتوزيد اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  85,
+        "bals":  false
+    },
+    {
+        "id":  447,
+        "customer_id":  2,
+        "name":  "بارثريم فورت اقراص10قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  85,
+        "bals":  false
+    },
+    {
+        "id":  448,
+        "customer_id":  2,
+        "name":  "فيراميد800 اقراص20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  85,
+        "bals":  false
+    },
+    {
+        "id":  449,
+        "customer_id":  2,
+        "name":  "دي- نيدازول اقراص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  85,
+        "bals":  false
+    },
+    {
+        "id":  450,
+        "customer_id":  2,
+        "name":  "ميتيدين 300اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  85,
+        "bals":  false
+    },
+    {
+        "id":  451,
+        "customer_id":  2,
+        "name":  "ريسبيردين 4اقراص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  452,
+        "customer_id":  2,
+        "name":  "فيراميد400 اقراص 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  453,
+        "customer_id":  2,
+        "name":  "كابتوزيد اقراص مسلفنة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  454,
+        "customer_id":  2,
+        "name":  "مديفلوكس400اقراص مسلفنة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  455,
+        "customer_id":  2,
+        "name":  "اولتراافلوكس400 اقراص مسلفنة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  456,
+        "customer_id":  2,
+        "name":  "غاباميد 300 اقراص مسلفنة ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  457,
+        "customer_id":  2,
+        "name":  "غاباميد400 اقراص مسلفنة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  87,
+        "bals":  false
+    },
+    {
+        "id":  459,
+        "customer_id":  2,
+        "name":  "كلوراميكسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  461,
+        "customer_id":  2,
+        "name":  "بيوميسين مرهم عيني",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  462,
+        "customer_id":  2,
+        "name":  "فيراميد كريم",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  463,
+        "customer_id":  2,
+        "name":  "جنتاديكس مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  464,
+        "customer_id":  2,
+        "name":  "اولتراديكس مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  465,
+        "customer_id":  2,
+        "name":  "ديكسابوليسيد مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  466,
+        "customer_id":  2,
+        "name":  "جنتاميسين0,3 مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  467,
+        "customer_id":  2,
+        "name":  "توبراميد مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    },
+    {
+        "id":  468,
+        "customer_id":  2,
+        "name":  "فولميد بلس",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  89,
+        "bals":  false
+    },
+    {
+        "id":  469,
+        "customer_id":  2,
+        "name":  "سولتامول اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  89,
+        "bals":  false
+    },
+    {
+        "id":  470,
+        "customer_id":  2,
+        "name":  "ديمنهيدرينات اقراص100قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  90,
+        "bals":  false
+    },
+    {
+        "id":  471,
+        "customer_id":  2,
+        "name":  "الكتون 100 اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  91,
+        "bals":  false
+    },
+    {
+        "id":  472,
+        "customer_id":  2,
+        "name":  "كابتوميد 50 اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  91,
+        "bals":  false
+    },
+    {
+        "id":  473,
+        "customer_id":  2,
+        "name":  "نورفيتان اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  91,
+        "bals":  false
+    },
+    {
+        "id":  474,
+        "customer_id":  2,
+        "name":  "فولميد اقراص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  91,
+        "bals":  false
+    },
+    {
+        "id":  475,
+        "customer_id":  2,
+        "name":  "فيراميد 200 اقراص اليمن",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  91,
+        "bals":  false
+    },
+    {
+        "id":  476,
+        "customer_id":  2,
+        "name":  "كابتوميد 25 اقراص20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  478,
+        "customer_id":  2,
+        "name":  "ميداكلور250 12كبسولة",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  479,
+        "customer_id":  2,
+        "name":  "ميداكلور500 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  480,
+        "customer_id":  2,
+        "name":  "فيراميد800 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  86,
+        "bals":  false
+    },
+    {
+        "id":  482,
+        "customer_id":  1,
+        "name":  "فيتا3 اقراص 30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  60,
+        "bals":  false
+    },
+    {
+        "id":  483,
+        "customer_id":  2,
+        "name":  "الكتون100 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  484,
+        "customer_id":  2,
+        "name":  "الكتون50 اقراص 10 قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  485,
+        "customer_id":  2,
+        "name":  "كابتوميد50",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  486,
+        "customer_id":  2,
+        "name":  "نورفيتان 20 قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  487,
+        "customer_id":  2,
+        "name":  "فولميد اقراص 50قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  488,
+        "customer_id":  2,
+        "name":  "فيراميد 200 اقراص 20قرص اليمن",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  30,
+        "bals":  false
+    },
+    {
+        "id":  492,
+        "customer_id":  1,
+        "name":  "الودوبا125 30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  34,
+        "bals":  false
+    },
+    {
+        "id":  493,
+        "customer_id":  1,
+        "name":  "الودوبا250 30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  34,
+        "bals":  false
+    },
+    {
+        "id":  494,
+        "customer_id":  1,
+        "name":  "لودوبا500 30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  34,
+        "bals":  false
+    },
+    {
+        "id":  495,
+        "customer_id":  1,
+        "name":  "اماراكس1 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  496,
+        "customer_id":  1,
+        "name":  "اماراكس2 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  497,
+        "customer_id":  1,
+        "name":  "بيزورات5 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  498,
+        "customer_id":  1,
+        "name":  "بيزورات10 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  27,
+        "bals":  false
+    },
+    {
+        "id":  500,
+        "customer_id":  1,
+        "name":  "ديكلون50 10قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  26,
+        "bals":  false
+    },
+    {
+        "id":  501,
+        "customer_id":  2,
+        "name":  "باسبيران شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  502,
+        "customer_id":  2,
+        "name":  "باسبيران السودان شراب 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  503,
+        "customer_id":  2,
+        "name":  "بيبي كول شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  504,
+        "customer_id":  2,
+        "name":  "سيلوتوس شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  505,
+        "customer_id":  2,
+        "name":  "دياريكسين شراب100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  506,
+        "customer_id":  2,
+        "name":  "ديكافيتامين شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  507,
+        "customer_id":  2,
+        "name":  "بكتوميد اطفال شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  508,
+        "customer_id":  2,
+        "name":  "بكتوميد كبار شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  509,
+        "customer_id":  2,
+        "name":  "نيو بكتوميد شراب 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  510,
+        "customer_id":  2,
+        "name":  "نيو بكتوميد كبار شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  511,
+        "customer_id":  2,
+        "name":  "استوميد شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  512,
+        "customer_id":  2,
+        "name":  "الليرجيكس شراب 100مل ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  513,
+        "customer_id":  2,
+        "name":  "كلارامكس شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  514,
+        "customer_id":  2,
+        "name":  "امبروكسول شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  515,
+        "customer_id":  2,
+        "name":  "تيمو بكتول شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  516,
+        "customer_id":  2,
+        "name":  "بنزوات البنزيل لوسيون 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  517,
+        "customer_id":  2,
+        "name":  "سولتامول شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  518,
+        "customer_id":  2,
+        "name":  "بروميكسين شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  519,
+        "customer_id":  2,
+        "name":  "فالبروميد شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  520,
+        "customer_id":  2,
+        "name":  "فالبروميد السودان شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  521,
+        "customer_id":  1,
+        "name":  "مونوكسام250 شراب 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  522,
+        "customer_id":  1,
+        "name":  "اوغماسيل 457 فورت شراب 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  523,
+        "customer_id":  1,
+        "name":  "اوغماسيل 156,25 شراب 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  524,
+        "customer_id":  1,
+        "name":  "اوغماسيل 312,50 شراب 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  525,
+        "customer_id":  1,
+        "name":  "اموكسام 250 شراب 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  526,
+        "customer_id":  1,
+        "name":  "كلوكسام 250 شراب 60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  527,
+        "customer_id":  1,
+        "name":  "نيوميكسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  528,
+        "customer_id":  1,
+        "name":  "جنتاسين مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  529,
+        "customer_id":  1,
+        "name":  "جنتاسين كريم ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  40,
+        "bals":  false
+    },
+    {
+        "id":  530,
+        "customer_id":  1,
+        "name":  "ديكلون كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  41,
+        "bals":  false
+    },
+    {
+        "id":  531,
+        "customer_id":  1,
+        "name":  "هياليبسين اقراص 50 قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  95,
+        "bals":  false
+    },
+    {
+        "id":  532,
+        "customer_id":  1,
+        "name":  "هيامول 500 قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  96,
+        "bals":  false
+    },
+    {
+        "id":  533,
+        "customer_id":  1,
+        "name":  "بينسلامين 125 50كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  20,
+        "bals":  false
+    },
+    {
+        "id":  534,
+        "customer_id":  1,
+        "name":  "بنسلامين250 50 كبسولة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  20,
+        "bals":  false
+    },
+    {
+        "id":  535,
+        "customer_id":  1,
+        "name":  "اوغماسيل 156,25 شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  536,
+        "customer_id":  1,
+        "name":  "اوغماسيل 156,25 100مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  99,
+        "bals":  false
+    },
+    {
+        "id":  537,
+        "customer_id":  1,
+        "name":  "مونوكسام 250 100مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  99,
+        "bals":  false
+    },
+    {
+        "id":  538,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم 1000عضلي",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  539,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم 1000وريدي",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  540,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم500عضلي",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  541,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم وريدي",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  542,
+        "customer_id":  1,
+        "name":  "سيفوتاكسيم عضلي/وريدي",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  13,
+        "bals":  false
+    },
+    {
+        "id":  543,
+        "customer_id":  1,
+        "name":  "مونوكسام250 شراب60مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  51,
+        "bals":  false
+    },
+    {
+        "id":  544,
+        "customer_id":  1,
+        "name":  "اوغماسيل457 فورت 60مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  51,
+        "bals":  false
+    },
+    {
+        "id":  545,
+        "customer_id":  1,
+        "name":  "اوغماسيل312,5شراب 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  99,
+        "bals":  false
+    },
+    {
+        "id":  546,
+        "customer_id":  3,
+        "name":  "كروتاميتون كريم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  547,
+        "customer_id":  3,
+        "name":  "ديبوديرم مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  102,
+        "bals":  false
+    },
+    {
+        "id":  548,
+        "customer_id":  3,
+        "name":  "ديبوديرم كريم 10غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  102,
+        "bals":  false
+    },
+    {
+        "id":  549,
+        "customer_id":  3,
+        "name":  "ديبوديرم مرهم 30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  103,
+        "bals":  false
+    },
+    {
+        "id":  550,
+        "customer_id":  3,
+        "name":  "ديبوديرم كريم 30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  103,
+        "bals":  false
+    },
+    {
+        "id":  551,
+        "customer_id":  3,
+        "name":  "ميكوزالين جل فموي 30غ ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  104,
+        "bals":  false
+    },
+    {
+        "id":  552,
+        "customer_id":  3,
+        "name":  "ميكوزالين 30غ جل فموي اليمن",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  105,
+        "bals":  false
+    },
+    {
+        "id":  553,
+        "customer_id":  3,
+        "name":  "ميكوزالين 50غ جل فموي ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  106,
+        "bals":  false
+    },
+    {
+        "id":  554,
+        "customer_id":  3,
+        "name":  "فينوجيل 40غ جل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  107,
+        "bals":  false
+    },
+    {
+        "id":  555,
+        "customer_id":  3,
+        "name":  "روماتيزم ستوب 40غ جل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  107,
+        "bals":  false
+    },
+    {
+        "id":  556,
+        "customer_id":  3,
+        "name":  "اندوجل 40غ جل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  107,
+        "bals":  false
+    },
+    {
+        "id":  557,
+        "customer_id":  3,
+        "name":  "كروتاميتول 40غ كريم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  107,
+        "bals":  false
+    },
+    {
+        "id":  558,
+        "customer_id":  3,
+        "name":  "ميكوزالين 3بويضات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  108,
+        "bals":  false
+    },
+    {
+        "id":  559,
+        "customer_id":  3,
+        "name":  "ساليسيد10غ مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  109,
+        "bals":  false
+    },
+    {
+        "id":  560,
+        "customer_id":  6,
+        "name":  "الما فلوكس اقراص",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  125,
+        "bals":  false
+    },
+    {
+        "id":  561,
+        "customer_id":  6,
+        "name":  "مكلوكسام اقراص",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  125,
+        "bals":  false
+    },
+    {
+        "id":  562,
+        "customer_id":  6,
+        "name":  "المافيت",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  126,
+        "bals":  false
+    },
+    {
+        "id":  563,
+        "customer_id":  6,
+        "name":  "الما فيت",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  127,
+        "bals":  false
+    },
+    {
+        "id":  564,
+        "customer_id":  6,
+        "name":  "الما فيت",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  128,
+        "bals":  false
+    },
+    {
+        "id":  565,
+        "customer_id":  6,
+        "name":  "المافونغ اقراص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  129,
+        "bals":  false
+    },
+    {
+        "id":  566,
+        "customer_id":  6,
+        "name":  "بولي بين اقراص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  130,
+        "bals":  false
+    },
+    {
+        "id":  567,
+        "customer_id":  6,
+        "name":  "برازول 40ملغ اقراص",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  131,
+        "bals":  false
+    },
+    {
+        "id":  568,
+        "customer_id":  6,
+        "name":  "ديلوكسازول 30مضغوطة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  132,
+        "bals":  false
+    },
+    {
+        "id":  569,
+        "customer_id":  6,
+        "name":  "المافين ب-ي 20مضغوطة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  133,
+        "bals":  false
+    },
+    {
+        "id":  570,
+        "customer_id":  6,
+        "name":  "كاتازون30مضغوطة",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  134,
+        "bals":  false
+    },
+    {
+        "id":  571,
+        "customer_id":  2,
+        "name":  "تولوكس اصفر 20حب مص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  69,
+        "bals":  false
+    },
+    {
+        "id":  572,
+        "customer_id":  2,
+        "name":  "تولوكس برتقالي20حب مص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  69,
+        "bals":  false
+    },
+    {
+        "id":  573,
+        "customer_id":  2,
+        "name":  "هالوميد0,520قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  574,
+        "customer_id":  2,
+        "name":  "هالوميد1,5 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  575,
+        "customer_id":  2,
+        "name":  "هالوميد5 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  576,
+        "customer_id":  2,
+        "name":  "ديكساميد0,5 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  577,
+        "customer_id":  2,
+        "name":  "ديكساميد1,5 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  578,
+        "customer_id":  2,
+        "name":  "استوميد 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  579,
+        "customer_id":  2,
+        "name":  "لوتان 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  580,
+        "customer_id":  2,
+        "name":  "ايزوردين 20قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  92,
+        "bals":  false
+    },
+    {
+        "id":  581,
+        "customer_id":  2,
+        "name":  "دياريكس 30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  72,
+        "bals":  false
+    },
+    {
+        "id":  582,
+        "customer_id":  2,
+        "name":  "ديبريميد30قرص",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  73,
+        "bals":  false
+    },
+    {
+        "id":  583,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد400 10محافظ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  57,
+        "bals":  false
+    },
+    {
+        "id":  584,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد200 10محافظ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  57,
+        "bals":  false
+    },
+    {
+        "id":  585,
+        "customer_id":  2,
+        "name":  "ميدي فلو ن/ط 10كبسولات",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  57,
+        "bals":  false
+    },
+    {
+        "id":  586,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد400 10محافظ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  587,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد200 10محافظ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  588,
+        "customer_id":  2,
+        "name":  "فولميدبلس 20محفظة ن/ط",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  62,
+        "bals":  false
+    },
+    {
+        "id":  589,
+        "customer_id":  2,
+        "name":  "كلوراميكسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  590,
+        "customer_id":  2,
+        "name":  "بيوميسين مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  591,
+        "customer_id":  2,
+        "name":  "بيوميسين مرهم عيني اليمن",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  592,
+        "customer_id":  2,
+        "name":  "فيراميد كريم 5غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  593,
+        "customer_id":  2,
+        "name":  "فيراميد مرهم عيني",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  594,
+        "customer_id":  2,
+        "name":  "جنتاديكس مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  595,
+        "customer_id":  2,
+        "name":  "اولتراديكس مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  596,
+        "customer_id":  2,
+        "name":  "ديكسابوليسيد مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  597,
+        "customer_id":  2,
+        "name":  "جنتاميسين0,3%مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  598,
+        "customer_id":  2,
+        "name":  "توبراميد مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  599,
+        "customer_id":  2,
+        "name":  "بولي تري مرهم عيني ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  39,
+        "bals":  false
+    },
+    {
+        "id":  600,
+        "customer_id":  2,
+        "name":  "نيستاميد كريم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  106,
+        "bals":  false
+    },
+    {
+        "id":  601,
+        "customer_id":  2,
+        "name":  "بلسم الالام 50غ كريم",
+        "uv":  2,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  602,
+        "customer_id":  2,
+        "name":  "اولتراديكس-ج 40غ مرهم",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  603,
+        "customer_id":  2,
+        "name":  "اولتراديكس مرهم 40غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  604,
+        "customer_id":  2,
+        "name":  "سالي سينولون مرهم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  605,
+        "customer_id":  2,
+        "name":  "سالي سينولون كريم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  606,
+        "customer_id":  2,
+        "name":  "فولتاميد جل استحلابي 50غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  607,
+        "customer_id":  2,
+        "name":  "سينولون -ن كريم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  608,
+        "customer_id":  2,
+        "name":  "سينولون -ن مرهم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  609,
+        "customer_id":  2,
+        "name":  "سينولون تار مرهم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  610,
+        "customer_id":  2,
+        "name":  "براندكس كريم 40غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  110,
+        "bals":  false
+    },
+    {
+        "id":  611,
+        "customer_id":  2,
+        "name":  "اولتراديكس -ج 40غ مرهم",
+        "uv":  2,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  137,
+        "bals":  false
+    },
+    {
+        "id":  612,
+        "customer_id":  2,
+        "name":  "بلسم الالام 50غ كريم",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  137,
+        "bals":  false
+    },
+    {
+        "id":  613,
+        "customer_id":  2,
+        "name":  "ليدوجل 30غ جل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  135,
+        "bals":  false
+    },
+    {
+        "id":  614,
+        "customer_id":  2,
+        "name":  "جنتاميسين -ميديكو 0,3%مرهم 30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  135,
+        "bals":  false
+    },
+    {
+        "id":  615,
+        "customer_id":  2,
+        "name":  "جنتاميسين-ميديكو كريم 30غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  135,
+        "bals":  false
+    },
+    {
+        "id":  616,
+        "customer_id":  2,
+        "name":  "فولتاميد جل استحلابي 30غ",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  135,
+        "bals":  false
+    },
+    {
+        "id":  617,
+        "customer_id":  2,
+        "name":  "بلسم الالام 50غ كريم",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  136,
+        "bals":  false
+    },
+    {
+        "id":  618,
+        "customer_id":  2,
+        "name":  "سالي سينولون 20غ مرهم",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  138,
+        "bals":  false
+    },
+    {
+        "id":  619,
+        "customer_id":  2,
+        "name":  "بروكتو سينولون مرهم 20غ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  138,
+        "bals":  false
+    },
+    {
+        "id":  620,
+        "customer_id":  2,
+        "name":  "جنتاميسين0,3%مرهم عيني",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  139,
+        "bals":  false
+    },
+    {
+        "id":  621,
+        "customer_id":  2,
+        "name":  "باسبيران تحاميل 8 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  81,
+        "bals":  false
+    },
+    {
+        "id":  622,
+        "customer_id":  2,
+        "name":  "جينوميد 100 6بويضات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  81,
+        "bals":  false
+    },
+    {
+        "id":  623,
+        "customer_id":  2,
+        "name":  "دولوبسكوميد تحاميل 8تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  81,
+        "bals":  false
+    },
+    {
+        "id":  624,
+        "customer_id":  2,
+        "name":  "اولترامول 125 للرضع 8تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  140,
+        "bals":  false
+    },
+    {
+        "id":  625,
+        "customer_id":  2,
+        "name":  "اولترامول 250 اطفال 8 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  140,
+        "bals":  false
+    },
+    {
+        "id":  626,
+        "customer_id":  2,
+        "name":  "ميداكس تحاميل 8 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  140,
+        "bals":  false
+    },
+    {
+        "id":  627,
+        "customer_id":  2,
+        "name":  "اولترامول 125للرضع 8تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  141,
+        "bals":  false
+    },
+    {
+        "id":  628,
+        "customer_id":  2,
+        "name":  "اولترامول250 اطفال 8 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  141,
+        "bals":  false
+    },
+    {
+        "id":  629,
+        "customer_id":  2,
+        "name":  "اولترامول كبار 8تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  141,
+        "bals":  false
+    },
+    {
+        "id":  630,
+        "customer_id":  2,
+        "name":  "اولترامول 125للرضع 8 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  142,
+        "bals":  false
+    },
+    {
+        "id":  631,
+        "customer_id":  2,
+        "name":  "اولترامول 250 اطفال 8تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  142,
+        "bals":  false
+    },
+    {
+        "id":  632,
+        "customer_id":  2,
+        "name":  "جينوميد100 6بويضات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  142,
+        "bals":  false
+    },
+    {
+        "id":  633,
+        "customer_id":  2,
+        "name":  "نازوميد 400 6بويضات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  142,
+        "bals":  false
+    },
+    {
+        "id":  634,
+        "customer_id":  2,
+        "name":  "فورتيكام 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  143,
+        "bals":  false
+    },
+    {
+        "id":  635,
+        "customer_id":  2,
+        "name":  "اندوميتاسين 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  143,
+        "bals":  false
+    },
+    {
+        "id":  636,
+        "customer_id":  7,
+        "name":  "بروكتو سينولون 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  143,
+        "bals":  false
+    },
+    {
+        "id":  637,
+        "customer_id":  2,
+        "name":  "بروكتو سينولون 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  144,
+        "bals":  false
+    },
+    {
+        "id":  638,
+        "customer_id":  2,
+        "name":  "فولتاميد25 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  144,
+        "bals":  false
+    },
+    {
+        "id":  639,
+        "customer_id":  2,
+        "name":  "ميداكس كبار 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  640,
+        "customer_id":  7,
+        "name":  "ميداكس للرضع 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  641,
+        "customer_id":  2,
+        "name":  "دولوبسكوميد كبار 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  642,
+        "customer_id":  2,
+        "name":  "فولتاميد100 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  643,
+        "customer_id":  2,
+        "name":  "بروكتو سينولون 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  644,
+        "customer_id":  2,
+        "name":  "يوريزول300 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  645,
+        "customer_id":  2,
+        "name":  "كيتوفين 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  646,
+        "customer_id":  2,
+        "name":  "لاكزاميد5 اطفال 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  647,
+        "customer_id":  2,
+        "name":  "لاكزاميد 10 كبار 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  648,
+        "customer_id":  2,
+        "name":  "اندوميتاسين 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  649,
+        "customer_id":  2,
+        "name":  "اندوميتاسين احمر للتصدير 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  650,
+        "customer_id":  2,
+        "name":  "اولترامول 125للرضع 8تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  651,
+        "customer_id":  2,
+        "name":  "فولتاميد 12,5 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  652,
+        "customer_id":  2,
+        "name":  "فولتاميد25 10تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  653,
+        "customer_id":  2,
+        "name":  "فولتاميد 50 10 تحاميل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  654,
+        "customer_id":  2,
+        "name":  "نازوميد 400 6بويضات",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  146,
+        "bals":  false
+    },
+    {
+        "id":  655,
+        "customer_id":  2,
+        "name":  "فيراميد 800 20 قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  146,
+        "bals":  false
+    },
+    {
+        "id":  656,
+        "customer_id":  2,
+        "name":  "ميترونيدازول 10بويضات",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  147,
+        "bals":  false
+    },
+    {
+        "id":  658,
+        "customer_id":  2,
+        "name":  "فيراميد شراب 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  49,
+        "bals":  false
+    },
+    {
+        "id":  659,
+        "customer_id":  2,
+        "name":  "كيفيليكسين 250 60مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  660,
+        "customer_id":  2,
+        "name":  "زيناميد250 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  661,
+        "customer_id":  2,
+        "name":  "سوبراكسيميد بودرة جافة 60مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  662,
+        "customer_id":  2,
+        "name":  "فالبروميد اليمن 100مل",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  663,
+        "customer_id":  2,
+        "name":  "فالبروميد 100مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  664,
+        "customer_id":  2,
+        "name":  "سيفادروكس 250 100مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  665,
+        "customer_id":  2,
+        "name":  "سيفادروكس 500 100مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  666,
+        "customer_id":  2,
+        "name":  "نيستاميد ن/ط 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  667,
+        "customer_id":  2,
+        "name":  "نيستاميد 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  668,
+        "customer_id":  2,
+        "name":  "ميداكلور125 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  669,
+        "customer_id":  2,
+        "name":  "ميداكلور 250 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  670,
+        "customer_id":  7,
+        "name":  "كيفيلكسين25060مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  671,
+        "customer_id":  2,
+        "name":  "ميدي -فلو 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  672,
+        "customer_id":  2,
+        "name":  "سيفيبرول 250 60مل شراب",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  54,
+        "bals":  false
+    },
+    {
+        "id":  673,
+        "customer_id":  2,
+        "name":  "سيفادروكس500 100مل شراب",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  53,
+        "bals":  false
+    },
+    {
+        "id":  674,
+        "customer_id":  2,
+        "name":  "فلورا-ج 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  80,
+        "bals":  false
+    },
+    {
+        "id":  675,
+        "customer_id":  2,
+        "name":  "اوتيكول 10مل قطرة اذنية/انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  151,
+        "bals":  false
+    },
+    {
+        "id":  676,
+        "customer_id":  2,
+        "name":  "كلورامفينكول10مل اليمن",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  151,
+        "bals":  false
+    },
+    {
+        "id":  677,
+        "customer_id":  2,
+        "name":  "ميكوميد 15مل محلول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  150,
+        "bals":  false
+    },
+    {
+        "id":  678,
+        "customer_id":  2,
+        "name":  "سلفدرين اطفال 10مل اذنية/انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  150,
+        "bals":  false
+    },
+    {
+        "id":  679,
+        "customer_id":  2,
+        "name":  "سلفدرين كبار 10مل قطرة اذنية/انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  150,
+        "bals":  false
+    },
+    {
+        "id":  680,
+        "customer_id":  8,
+        "name":  "تعبئة",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  152,
+        "bals":  false
+    },
+    {
+        "id":  681,
+        "customer_id":  8,
+        "name":  "مكياج كريم",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  153,
+        "bals":  false
+    },
+    {
+        "id":  682,
+        "customer_id":  8,
+        "name":  "مكياج كريم",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  154,
+        "bals":  false
+    },
+    {
+        "id":  683,
+        "customer_id":  8,
+        "name":  "تعبئة",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  155,
+        "bals":  false
+    },
+    {
+        "id":  684,
+        "customer_id":  8,
+        "name":  "تعبئة بودرة ",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  156,
+        "bals":  false
+    },
+    {
+        "id":  685,
+        "customer_id":  8,
+        "name":  "تعبئة حمرة خد",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  157,
+        "bals":  false
+    },
+    {
+        "id":  686,
+        "customer_id":  8,
+        "name":  "تعبئة بودرة خد",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  158,
+        "bals":  false
+    },
+    {
+        "id":  687,
+        "customer_id":  8,
+        "name":  "بودرة خد مليسة (حمرة خد)",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  159,
+        "bals":  false
+    },
+    {
+        "id":  688,
+        "customer_id":  8,
+        "name":  "بودرة مضغوطة",
+        "uv":  0,
+        "lam":  1,
+        "mat":  0,
+        "measure_id":  160,
+        "bals":  false
+    },
+    {
+        "id":  689,
+        "customer_id":  8,
+        "name":  "علبة كابتشينو",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  161,
+        "bals":  false
+    },
+    {
+        "id":  690,
+        "customer_id":  7,
+        "name":  "بروستد كريش قياس صغير",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  163,
+        "bals":  false
+    },
+    {
+        "id":  691,
+        "customer_id":  7,
+        "name":  "علبة كريش قياس كبير",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  162,
+        "bals":  false
+    },
+    {
+        "id":  692,
+        "customer_id":  9,
+        "name":  "اي سي بي كوزميكس بلوس",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  164,
+        "bals":  false
+    },
+    {
+        "id":  693,
+        "customer_id":  9,
+        "name":  "ماستي سير",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  165,
+        "bals":  false
+    },
+    {
+        "id":  694,
+        "customer_id":  4,
+        "name":  "دلتا -ك ",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  695,
+        "customer_id":  4,
+        "name":  "تايلور 20% محلول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  696,
+        "customer_id":  4,
+        "name":  "سبيراديكس20%محلول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  697,
+        "customer_id":  4,
+        "name":  "هستا",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  698,
+        "customer_id":  4,
+        "name":  "دلتا بريم10%محلول",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  699,
+        "customer_id":  4,
+        "name":  "دلتا-ك50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  700,
+        "customer_id":  4,
+        "name":  "تايلور20%50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  701,
+        "customer_id":  4,
+        "name":  "سبيراديكس20% 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  702,
+        "customer_id":  4,
+        "name":  "هستا 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  703,
+        "customer_id":  4,
+        "name":  "دلتا بريم 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  704,
+        "customer_id":  4,
+        "name":  "انروكس20% 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  705,
+        "customer_id":  4,
+        "name":  "دلتامايسين 20% 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  706,
+        "customer_id":  4,
+        "name":  "دلتا زيكس 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  707,
+        "customer_id":  4,
+        "name":  "لينكو-س 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  708,
+        "customer_id":  4,
+        "name":  "دلتا ديكس 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  709,
+        "customer_id":  4,
+        "name":  "جنتا ت-س 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  710,
+        "customer_id":  4,
+        "name":  "دلتا فينكول 30% 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  711,
+        "customer_id":  4,
+        "name":  "دلتا موكس15% 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  14,
+        "bals":  false
+    },
+    {
+        "id":  712,
+        "customer_id":  4,
+        "name":  "امبي بلاس 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  713,
+        "customer_id":  4,
+        "name":  "سيفالوكس 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  714,
+        "customer_id":  4,
+        "name":  "انروكس5% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  715,
+        "customer_id":  4,
+        "name":  "سيبروكس5% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  716,
+        "customer_id":  4,
+        "name":  "دلتا جين 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  717,
+        "customer_id":  4,
+        "name":  "جنتا 10% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  718,
+        "customer_id":  4,
+        "name":  "دلتا بريم 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  719,
+        "customer_id":  4,
+        "name":  "انروكس 10% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  720,
+        "customer_id":  4,
+        "name":  "دلتا مايسين 20% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  721,
+        "customer_id":  4,
+        "name":  "دلتا فيت 3 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  722,
+        "customer_id":  4,
+        "name":  "جنتا ت-س 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  723,
+        "customer_id":  4,
+        "name":  "دلتا موكس 15% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  724,
+        "customer_id":  4,
+        "name":  "تايلور 20% 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  112,
+        "bals":  false
+    },
+    {
+        "id":  725,
+        "customer_id":  4,
+        "name":  "دياريكسين 125مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  113,
+        "bals":  false
+    },
+    {
+        "id":  726,
+        "customer_id":  4,
+        "name":  "دلتا مكتين 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  114,
+        "bals":  false
+    },
+    {
+        "id":  727,
+        "customer_id":  4,
+        "name":  "دلتا مكتين 100مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  115,
+        "bals":  false
+    },
+    {
+        "id":  728,
+        "customer_id":  4,
+        "name":  "دلتا مكتين 50مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  116,
+        "bals":  false
+    },
+    {
+        "id":  729,
+        "customer_id":  2,
+        "name":  "بريدينيسد10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  730,
+        "customer_id":  2,
+        "name":  "جنتاميسين10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  731,
+        "customer_id":  2,
+        "name":  "ميديكائين 0,4%10مل قطرةعينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  732,
+        "customer_id":  2,
+        "name":  "ميدرياميد 1%5مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  733,
+        "customer_id":  2,
+        "name":  "سلفدرين اطفال 10مل قطرة اذنية/انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  734,
+        "customer_id":  2,
+        "name":  "سلفدرين كبار 10مل قطرة قطرة اذنية /انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  735,
+        "customer_id":  2,
+        "name":  "ديكساميد-ن 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  736,
+        "customer_id":  2,
+        "name":  "ديكساميد 10مل عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  737,
+        "customer_id":  2,
+        "name":  "اوتيكول 10مل اذنية/انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  738,
+        "customer_id":  2,
+        "name":  "تروزوميد10مل عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  739,
+        "customer_id":  2,
+        "name":  "توبراميد0,3% 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  740,
+        "customer_id":  2,
+        "name":  "باسبيران10مل نقط فموية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  741,
+        "customer_id":  2,
+        "name":  "اوتيكلور 10مل اذنية/انفية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  742,
+        "customer_id":  2,
+        "name":  "كوزبتول 5مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  743,
+        "customer_id":  2,
+        "name":  "ديكساكلور 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  744,
+        "customer_id":  2,
+        "name":  "فلورا-ج 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  745,
+        "customer_id":  7,
+        "name":  "سيكلوميد1%10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  746,
+        "customer_id":  2,
+        "name":  "اوفتاسينس20 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  747,
+        "customer_id":  2,
+        "name":  "اوفتاسينس40 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  748,
+        "customer_id":  2,
+        "name":  "ديكسابوليسيد 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  749,
+        "customer_id":  2,
+        "name":  "بريدينفرين 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  750,
+        "customer_id":  2,
+        "name":  "فيكورتين 10مل قطرة انفية/ا\\نية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  751,
+        "customer_id":  2,
+        "name":  "اتروبين 1% 10مل قطرة عينية",
+        "uv":  0,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  752,
+        "customer_id":  2,
+        "name":  "اوتيكورت 10مل قطرة اذنية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  753,
+        "customer_id":  2,
+        "name":  "سينغوميد4 اطفال 20 قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  64,
+        "bals":  false
+    },
+    {
+        "id":  754,
+        "customer_id":  2,
+        "name":  "جنتادكس 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  755,
+        "customer_id":  2,
+        "name":  "اسي -برام 20 20قرص",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  61,
+        "bals":  false
+    },
+    {
+        "id":  756,
+        "customer_id":  2,
+        "name":  "اولترامول 500 كبار 10تحاميل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  145,
+        "bals":  false
+    },
+    {
+        "id":  757,
+        "customer_id":  2,
+        "name":  "زيناميد125 شراب 60مل",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  98,
+        "bals":  false
+    },
+    {
+        "id":  758,
+        "customer_id":  2,
+        "name":  "ديكساميد-ج 10مل قطرة عينية",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  148,
+        "bals":  false
+    },
+    {
+        "id":  759,
+        "customer_id":  2,
+        "name":  "بولي تري مهم عيني",
+        "uv":  1,
+        "lam":  0,
+        "mat":  0,
+        "measure_id":  88,
+        "bals":  false
+    }
+]

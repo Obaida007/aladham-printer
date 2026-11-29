@@ -1,0 +1,18 @@
+{
+  "name": "printer-web",
+  "private": true,
+  "packageManager": "pnpm@12.15.0",
+  "scripts": {
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm --filter @printer/domain build && pnpm --filter @printer/api build && pnpm --filter @printer/web build",
+    "api": "pnpm --filter @printer/api",
+    "web": "pnpm --filter @printer/web",
+    "db:push": "pnpm --filter @printer/api exec prisma db push",
+    "db:seed": "pnpm --filter @printer/api seed",
+    "db:setup": "pnpm --filter @printer/api exec prisma db push && pnpm --filter @printer/api seed",
+    "test": "pnpm --filter @printer/domain test",
+    "import:mdf": "pnpm --filter @printer/api import:mdf",
+    "predev": "pnpm --filter @printer/domain build",
+    "release": "node scripts/make-release.mjs"
+  }
+}

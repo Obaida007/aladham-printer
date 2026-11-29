@@ -1,0 +1,510 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خوارزمية القصّ — مثال مطبَّق خطوة بخطوة</title>
+<style>
+  :root{
+    --bg:#f7f7f6; --fg:#232423; --muted:#6b6c6b; --line:#e3e4e3; --card:#fff;
+    --primary:#061bb0; --primary-soft:#061bb014; --kraft:#a8651c; --kraft-soft:#a8651c14;
+    --ok:#15803d; --ok-soft:#15803d14; --bad:#b91c1c; --dead:#9a9b9a;
+    --code:#f0f0ef;
+  }
+  @media (prefers-color-scheme: dark){
+    :root:not([data-theme="light"]){
+      --bg:#1a1b1a; --fg:#e9e9e7; --muted:#9b9c9b; --line:#333433; --card:#232423;
+      --primary:#7b8ff0; --primary-soft:#7b8ff01f; --kraft:#d79a4e; --kraft-soft:#d79a4e1f;
+      --ok:#5bbd7e; --ok-soft:#5bbd7e1f; --bad:#f08b8b; --dead:#6b6c6b;
+      --code:#1f201f;
+    }
+  }
+  :root[data-theme="dark"]{
+    --bg:#1a1b1a; --fg:#e9e9e7; --muted:#9b9c9b; --line:#333433; --card:#232423;
+    --primary:#7b8ff0; --primary-soft:#7b8ff01f; --kraft:#d79a4e; --kraft-soft:#d79a4e1f;
+    --ok:#5bbd7e; --ok-soft:#5bbd7e1f; --bad:#f08b8b; --dead:#6b6c6b;
+    --code:#1f201f;
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0; background:var(--bg); color:var(--fg);
+    font-family:"Segoe UI","Noto Sans Arabic",Tahoma,Arial,sans-serif;
+    font-size:15px; line-height:1.75;
+  }
+  .wrap{max-width:1000px; margin:0 auto; padding:32px 16px 80px}
+  h1{font-size:1.65rem; line-height:1.4; margin:0 0 6px}
+  h2{font-size:1.15rem; margin:44px 0 12px; padding-bottom:6px; border-bottom:2px solid var(--line); color:var(--primary)}
+  h3{font-size:1rem; margin:0 0 4px}
+  p{margin:10px 0}
+  .lead{color:var(--muted); margin:0 0 4px}
+  .num,.ltr{direction:ltr; unicode-bidi:isolate}
+  code,.mono{font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; font-size:.86em}
+  pre{
+    background:var(--code); border:1px solid var(--line); border-radius:10px;
+    padding:14px 16px; overflow-x:auto; direction:ltr; text-align:left;
+    font-family:ui-monospace,"Cascadia Mono",Consolas,monospace; font-size:.84rem; line-height:1.7;
+  }
+  .card{background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px; margin:16px 0}
+  .step{display:grid; grid-template-columns:260px 1fr; gap:22px; align-items:start}
+  @media (max-width:760px){ .step{grid-template-columns:1fr} }
+  .badge{
+    display:inline-block; border:1px solid var(--line); border-radius:999px;
+    padding:2px 10px; font-size:.75rem; color:var(--muted); background:var(--bg);
+  }
+  .badge.win{border-color:var(--ok); color:var(--ok); background:var(--ok-soft)}
+  .badge.num{direction:ltr}
+  table{border-collapse:collapse; width:100%; margin:12px 0; font-size:.88rem}
+  th,td{border-bottom:1px solid var(--line); padding:7px 9px; text-align:start}
+  th{color:var(--muted); font-weight:600; font-size:.78rem}
+  td.n,th.n{direction:ltr; text-align:center; font-variant-numeric:tabular-nums}
+  tr.win td{background:var(--ok-soft); font-weight:600}
+  tr.win td:first-child{border-inline-start:3px solid var(--ok)}
+  .next{
+    margin-top:12px; padding:10px 12px; border-inline-start:3px solid var(--primary);
+    background:var(--primary-soft); border-radius:0 8px 8px 0; font-size:.9rem;
+  }
+  .note{
+    margin-top:12px; padding:10px 12px; border:1px dashed var(--line);
+    border-radius:8px; font-size:.88rem; color:var(--muted);
+  }
+  .note b{color:var(--fg)}
+  svg{display:block; width:100%; height:auto}
+  .cap{font-size:.76rem; color:var(--muted); text-align:center; margin-top:6px}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:16px}
+  @media (max-width:760px){ .grid2{grid-template-columns:1fr} }
+  .kpi{display:flex; flex-wrap:wrap; gap:10px; margin:14px 0}
+  .kpi > div{
+    flex:1 1 150px; border:1px solid var(--line); border-radius:10px;
+    padding:10px 12px; background:var(--card);
+  }
+  .kpi span{display:block; font-size:.74rem; color:var(--muted)}
+  .kpi strong{font-size:1.3rem; direction:ltr; display:block; font-variant-numeric:tabular-nums}
+  .ok{color:var(--ok)} .bad{color:var(--bad)} .pri{color:var(--primary)}
+  footer{margin-top:50px; padding-top:16px; border-top:1px solid var(--line); color:var(--muted); font-size:.82rem}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+<h1>خوارزمية القصّ — مثال واقعي مطبَّق خطوة بخطوة</h1>
+<p class="lead">
+  قالب <span class="num">17 × 22</span> سم على لوح <span class="num">70 × 100</span> سم —
+  علبة كرتون صغيرة على أشيع مقاسات الألواح.
+</p>
+<p>
+  كل رقم في هذه الصفحة مأخوذ من تتبُّع فعليّ لتنفيذ
+  <code>computeOptimalTafsel</code>، لا من شرح مكتوب باليد.
+  الأنماط الثلاثة تعطي <b>16 قطعة</b>، والخوارزمية تعطي <b>18</b> وتُثبت أنه لا أفضل منها.
+</p>
+
+<div class="kpi">
+  <div><span>الأنماط الثلاثة</span><strong class="bad">16</strong><span>هدر 14%</span></div>
+  <div><span>الخوارزمية</span><strong class="ok">18</strong><span>هدر 3%</span></div>
+  <div><span>السقف النظري</span><strong>18</strong><span>بُلِغ ⇒ مُثبَت</span></div>
+  <div><span>حالات زارها البحث</span><strong>66</strong><span>من 209 ممكنة</span></div>
+</div>
+
+<!-- ═══════════════════════ 0 ═══════════════════════ -->
+<h2>الخطوة 0 — المعطيات وترتيب الأضلاع</h2>
+<div class="card">
+  <p>أول ما تفعله الدالّة: ترتيب ضلعَي كل مستطيل تصاعدياً، فلا يهمّ أيّهما كتبتَ أولاً.</p>
+<pre>x    = min(17, 22) = 17        ← الضلع الأصغر للقالب
+y    = max(17, 22) = 22        ← الضلع الأكبر للقالب
+W    = min(70, 100) = 70       ← الضلع الأصغر للوح
+H    = max(70, 100) = 100      ← الضلع الأكبر للوح
+
+مساحة القالب = 17 × 22  =   374 سم²
+مساحة اللوح  = 70 × 100 = 7,000 سم²
+
+السقف النظري = ⌊ 7000 ÷ 374 ⌋ = ⌊ 18.716 ⌋ = 18 قطعة</pre>
+  <div class="note">
+    <b>السقف النظري</b> سقف مساحةٍ أعمى: يفترض أن الورق سائل يُصبّ في اللوح بلا فراغ.
+    لا يمكن تجاوزه أبداً، وبلوغه نادر — ومتى بُلِغ انتهى السؤال.
+  </div>
+</div>
+
+<!-- ═══════════════════════ 1 ═══════════════════════ -->
+<h2>الخطوة 1 — نقاط الشبكة: تحويل بحث لا نهائي إلى بحث منتهٍ</h2>
+<div class="card">
+  <p>
+    موضع القصّ عدد حقيقي، ومواضعه بين <span class="num">0</span> و<span class="num">70</span>
+    لا تُعدّ. لكن الحافّة التي تنتج عن رصّ قطع لا تقع إلا عند مجموع مضاعفات ضلعَي القالب:
+  </p>
+<pre>نقاط الشبكة(L) = { i·x + j·y ≤ L  |  i ≥ 0 ، j ≥ 0 }
+               = { i·17 + j·22 ≤ L }</pre>
+  <p>قصٌّ في غير هذه المواضع إمّا يشطر قطعةً نصفين أو يترك شريطاً ميّتاً. والنتيجة:</p>
+
+  <h3>على عرض اللوح <span class="num">(L = 70)</span> — 11 نقطة</h3>
+  <svg viewBox="0 0 76 22" role="img" aria-label="نقاط الشبكة على العرض">
+    <line x1="3" y1="13" x2="73" y2="13" stroke="currentColor" stroke-width="0.3" opacity=".35"/>
+    <g fill="var(--primary)">
+      <circle cx="3" cy="13" r="1"/><circle cx="20" cy="13" r="1"/><circle cx="25" cy="13" r="1"/>
+      <circle cx="37" cy="13" r="1"/><circle cx="42" cy="13" r="1"/><circle cx="47" cy="13" r="1"/>
+      <circle cx="54" cy="13" r="1"/><circle cx="59" cy="13" r="1"/><circle cx="64" cy="13" r="1"/>
+      <circle cx="69" cy="13" r="1"/><circle cx="71" cy="13" r="1"/>
+    </g>
+    <g font-size="3" fill="var(--muted)" text-anchor="middle">
+      <text x="3" y="9">0</text><text x="20" y="9">17</text><text x="25" y="19">22</text>
+      <text x="37" y="9">34</text><text x="42" y="19">39</text><text x="47" y="9">44</text>
+      <text x="54" y="19">51</text><text x="59" y="9">56</text><text x="64" y="19">61</text>
+      <text x="69" y="9">66</text><text x="71" y="19">68</text>
+    </g>
+    <line x1="73" y1="10" x2="73" y2="16" stroke="var(--bad)" stroke-width="0.4"/>
+    <text x="73" y="8" font-size="3" fill="var(--bad)" text-anchor="middle">70</text>
+  </svg>
+  <div class="cap">
+    <span class="num">68 = 4×17</span> هي آخر نقطة قبل حافة اللوح —
+    و<span class="num">70</span> نفسها ليست نقطة شبكة.
+  </div>
+
+  <h3 style="margin-top:18px">على طول اللوح <span class="num">(L = 100)</span> — 19 نقطة</h3>
+<pre class="mono">0، 17، 22، 34، 39، 44، 51، 56، 61، 66، 68، 73، 78، 83، 85، 88، 90، 95، 100</pre>
+  <div class="note">
+    مجموع الحالات الممكنة في كل البحث = <span class="num">11 × 19 = 209</span> حالة.
+    رقم يُمشَّط كلّه في أقلّ من مللي ثانية — وهذا هو المكسب كلّه.
+  </div>
+</div>
+
+<!-- ═══════════════════════ 2 ═══════════════════════ -->
+<h2>الخطوة 2 — تقريب المساحة إلى أقرب نقطة تحتها</h2>
+<div class="step">
+  <div>
+    <svg viewBox="0 0 76 106" role="img" aria-label="اللوح بعد التقريب">
+      <defs><pattern id="h1" width="2.4" height="2.4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="2.4" stroke="var(--dead)" stroke-width="0.6"/></pattern></defs>
+      <rect x="3" y="3" width="70" height="100" fill="none" stroke="currentColor" stroke-width="0.6" opacity=".55"/>
+      <rect x="3" y="3" width="68" height="100" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="0.5"/>
+      <rect x="71" y="3" width="2" height="100" fill="url(#h1)"/>
+      <text x="37" y="55" font-size="5" fill="var(--primary)" text-anchor="middle" direction="ltr">68 × 100</text>
+      <text x="72" y="108" font-size="3" fill="var(--bad)" text-anchor="middle">2 سم</text>
+    </svg>
+    <div class="cap">الشريط المخطّط ميّت قبل أن يبدأ البحث</div>
+  </div>
+  <div>
+<pre>الحالة الابتدائية:
+  العرض ← أكبر نقطة شبكة ≤ 70  =  68      (فُقد 2 سم)
+  الطول ← أكبر نقطة شبكة ≤ 100 = 100      (لم يُفقد شيء)
+
+‏  solve(68, 100)</pre>
+    <p>
+      لماذا هذا التقريب صحيح لا تقريبيّ؟ لأن أصغر ضلع في القالب
+      <span class="num">17</span> سم، والشريط المتبقّي <span class="num">2</span> سم.
+      لا شيء يمكن أن يدخله مهما قُصّ اللوح بعد ذلك. فإسقاطه لا يخسر حلاً،
+      ويجعل كل حالة في البحث <b>زوجاً من نقطتي شبكة</b> — وهذا ما يجعل الحفظ ممكناً.
+    </p>
+    <div class="note">
+      الشريط الميّت يبقى موجوداً على الطاولة: القصّة الأولى تمتدّ على
+      <span class="num">70</span> سم كاملة. التقريب يخصّ <b>البحث</b> لا السكّين.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ 3 ═══════════════════════ -->
+<h2>الخطوة 3 — القاعدة التي تتكرّر</h2>
+<div class="card">
+  <p>لكل مستطيل، أربعة مرشَّحين ويُؤخذ أكبرهم:</p>
+<pre>‏f(w, h) = max ┌ ⌊w÷x⌋ × ⌊h÷y⌋                    ← ① ملء بالوضع الأصلي
+              │ ⌊w÷y⌋ × ⌊h÷x⌋                    ← ② ملء مُداراً 90°
+              │ max over c ∈ نقاط الشبكة:
+              │     f(c, h) + f(⌊w−c⌋, h)         ← ③ قصّة عمودية عند c
+              └     f(w, c) + f(w, ⌊h−c⌋)         ← ④ قصّة أفقية عند c
+
+c ≥ x دائماً (أقلّ من ذلك شريط ميّت)
+c ≤ w/2 يكفي  (القصّة عند c وعند w−c تعطيان الشطرين نفسهما)</pre>
+  <div class="note">
+    ① و② يُنهيان الفرع (ورقة في الشجرة). ③ و④ يفتحان فرعين يُحلّان
+    بالقاعدة نفسها. وما يُحفظ هو <b>المرشَّح الفائز</b> لا قيمته فقط — ومنه تُبنى خطّة القصّ.
+    <br><b>ملاحظة:</b> القصّة لا تفوز إلا إذا <b>تفوّقت فعلاً</b> على الملء؛ التعادل يبقي الملء،
+    فالكتل أقلّ والعمل أسهل.
+  </div>
+</div>
+
+<!-- ═══════════════════════ خطوة 4 ═══════════════════════ -->
+<h2>الخطوة 4 — <span class="num">solve(68, 100)</span> : اللوح كلّه</h2>
+<div class="step">
+  <div>
+    <svg viewBox="0 0 76 106" role="img" aria-label="القصّة الأولى">
+      <defs><pattern id="h2" width="2.4" height="2.4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="2.4" stroke="var(--dead)" stroke-width="0.6"/></pattern></defs>
+      <rect x="3" y="3" width="70" height="100" fill="url(#h2)" stroke="currentColor" stroke-width="0.6" opacity=".8"/>
+      <rect x="3" y="3" width="68" height="100" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="0.6"/>
+      <line x1="3" y1="20" x2="73" y2="20" stroke="var(--bad)" stroke-width="1" stroke-dasharray="2.6 1.6" stroke-linecap="round"/>
+      <text x="37" y="14" font-size="4" fill="var(--bad)" text-anchor="middle">اقطع عند 17</text>
+      <text x="37" y="62" font-size="4" fill="var(--primary)" text-anchor="middle" direction="ltr">68 × 83</text>
+    </svg>
+    <div class="cap">القصّة الأولى: أفقية عند <span class="num">17</span> سم</div>
+  </div>
+  <div>
+    <table>
+      <thead><tr><th>المرشَّح</th><th>المعادلة</th><th class="n">القطع</th></tr></thead>
+      <tbody>
+        <tr><td>① ملء أصلي</td><td class="ltr">⌊68÷17⌋ × ⌊100÷22⌋ = 4 × 4</td><td class="n">16</td></tr>
+        <tr><td>② ملء مُدار</td><td class="ltr">⌊68÷22⌋ × ⌊100÷17⌋ = 3 × 5</td><td class="n">15</td></tr>
+        <tr><td>③ أفضل قصّة عمودية</td><td class="ltr">f(17,100) + f(51,100) = 4 + 13</td><td class="n">17</td></tr>
+        <tr class="win"><td>④ أفضل قصّة أفقية</td><td class="ltr">f(68,17) + f(68,83) = 3 + 15</td><td class="n">18</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.87rem;color:var(--muted)">
+      جُرِّبت <span class="num">3</span> مواضع قصّ عمودية و<span class="num">5</span> أفقية.
+      الباقية استُبعدت بشرطَي <span class="num">c ≥ 17</span> و<span class="num">c ≤ w/2</span>.
+    </p>
+    <div class="next">
+      <b>الانتقال:</b> فاز ④ بـ <span class="num">18</span>، فانقسم اللوح إلى
+      <span class="num">68×17</span> (شريط سفلي) و<span class="num">68×83</span> (الباقي).
+      يُحلّ كلٌّ منهما بالقاعدة نفسها، مستقلّاً تماماً عن الآخر.
+    </div>
+    <div class="note">
+      لاحظ أن ① هو بالضبط ما يصل إليه <b>النمط الأول</b> من أنماط البرنامج القديم:
+      <span class="num">16</span>. الفرق كلّه أن الخوارزمية لم تقف عنده.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ خطوة 5 ═══════════════════════ -->
+<h2>الخطوة 5 — <span class="num">solve(68, 17)</span> : الشريط السفلي</h2>
+<div class="step">
+  <div>
+    <svg viewBox="0 0 76 106" role="img" aria-label="الشريط السفلي">
+      <defs><pattern id="h3" width="2.4" height="2.4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="2.4" stroke="var(--dead)" stroke-width="0.6"/></pattern></defs>
+      <rect x="3" y="3" width="70" height="100" fill="url(#h3)" stroke="currentColor" stroke-width="0.6" opacity=".8"/>
+      <rect x="3" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.5"/>
+      <rect x="25" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.5"/>
+      <rect x="47" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.5"/>
+      <line x1="3" y1="20" x2="73" y2="20" stroke="var(--bad)" stroke-width="0.8" stroke-dasharray="2.6 1.6"/>
+      <text x="37" y="60" font-size="4" fill="var(--muted)" text-anchor="middle">لاحقاً</text>
+    </svg>
+    <div class="cap">3 قطع مُدارة 90° — <span class="num">22×17</span> لكل واحدة</div>
+  </div>
+  <div>
+    <table>
+      <thead><tr><th>المرشَّح</th><th>المعادلة</th><th class="n">القطع</th></tr></thead>
+      <tbody>
+        <tr><td>① ملء أصلي</td><td class="ltr">⌊68÷17⌋ × ⌊17÷22⌋ = 4 × 0</td><td class="n">0</td></tr>
+        <tr class="win"><td>② ملء مُدار</td><td class="ltr">⌊68÷22⌋ × ⌊17÷17⌋ = 3 × 1</td><td class="n">3</td></tr>
+        <tr><td>③ أفضل قصّة عمودية</td><td class="ltr">f(22,17) + f(44,17) = 1 + 2</td><td class="n">3</td></tr>
+        <tr><td>④ قصّة أفقية</td><td class="ltr">لا موضع: 17 ÷ 2 &lt; 17</td><td class="n">—</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.87rem;color:var(--muted)">
+      ① يعطي صفراً لأن ارتفاع الشريط <span class="num">17</span> لا يتّسع لضلع القالب الأكبر
+      <span class="num">22</span>. القطعة لا تدخل إلا مُدارة.
+    </p>
+    <div class="next">
+      <b>الانتقال:</b> ② و③ متعادلان عند <span class="num">3</span>، فيفوز ② —
+      لأن القصّة لا تُقبل إلا إذا تفوّقت. <b>الفرع انتهى</b> (ورقة): ثلاث قطع، بلا قصّ إضافي.
+    </div>
+    <div class="note">
+      الباقي من العرض: <span class="num">68 − 3×22 = 2</span> سم، زائد الشريط الميّت
+      <span class="num">2</span> سم ⇒ <span class="num">4</span> سم هدر على يمين هذا الشريط.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ خطوة 6 ═══════════════════════ -->
+<h2>الخطوة 6 — <span class="num">solve(68, 83)</span> : الجزء العلوي</h2>
+<div class="step">
+  <div>
+    <svg viewBox="0 0 76 106" role="img" aria-label="الجزء العلوي">
+      <defs><pattern id="h4" width="2.4" height="2.4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="2.4" stroke="var(--dead)" stroke-width="0.6"/></pattern></defs>
+      <rect x="3" y="3" width="70" height="100" fill="url(#h4)" stroke="currentColor" stroke-width="0.6" opacity=".8"/>
+      <g opacity=".3">
+        <rect x="3" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="25" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="47" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+      </g>
+      <rect x="3" y="20" width="68" height="83" fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="0.6"/>
+      <line x1="3" y1="37" x2="73" y2="37" stroke="var(--bad)" stroke-width="1" stroke-dasharray="2.6 1.6" stroke-linecap="round"/>
+      <text x="37" y="31" font-size="4" fill="var(--bad)" text-anchor="middle">اقطع عند 17</text>
+      <text x="37" y="72" font-size="4" fill="var(--primary)" text-anchor="middle" direction="ltr">68 × 66</text>
+    </svg>
+    <div class="cap">القصّة الثانية: أفقية عند <span class="num">17</span> من قاعدة هذا الجزء</div>
+  </div>
+  <div>
+    <table>
+      <thead><tr><th>المرشَّح</th><th>المعادلة</th><th class="n">القطع</th></tr></thead>
+      <tbody>
+        <tr><td>① ملء أصلي</td><td class="ltr">⌊68÷17⌋ × ⌊83÷22⌋ = 4 × 3</td><td class="n">12</td></tr>
+        <tr><td>② ملء مُدار</td><td class="ltr">⌊68÷22⌋ × ⌊83÷17⌋ = 3 × 4</td><td class="n">12</td></tr>
+        <tr><td>③ أفضل قصّة عمودية</td><td class="ltr">f(17,83) + f(51,83) = 3 + 11</td><td class="n">14</td></tr>
+        <tr class="win"><td>④ أفضل قصّة أفقية</td><td class="ltr">f(68,17) + f(68,66) = 3 + 12</td><td class="n">15</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.87rem;color:var(--muted)">
+      ارتفاع <span class="num">83</span> يأخذ ثلاثة صفوف من <span class="num">22</span>
+      <span class="ltr">(= 66)</span> ويبقى <span class="num">17</span> ضائعاً في ①.
+      ④ يستثمر هذا الباقي بدل أن يهمله.
+    </p>
+    <div class="next">
+      <b>الانتقال:</b> فاز ④ بـ <span class="num">15</span>، فانقسم هذا الجزء إلى
+      <span class="num">68×17</span> و<span class="num">68×66</span>.
+    </div>
+    <div class="note">
+      <b>هنا تُلتقط الذاكرة:</b> <span class="num">solve(68, 17)</span> هي الحالة نفسها
+      التي حُلَّت في الخطوة 5. لا تُحسب ثانيةً — تُستردّ من الحفظ.
+      وهذا تكرّر <span class="num">387</span> مرّة في هذا المثال من أصل
+      <span class="num">453</span> نداء.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ خطوة 7 ═══════════════════════ -->
+<h2>الخطوة 7 — <span class="num">solve(68, 66)</span> : آخر فرع</h2>
+<div class="step">
+  <div>
+    <svg viewBox="0 0 76 106" role="img" aria-label="الفرع الأخير">
+      <defs><pattern id="h5" width="2.4" height="2.4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="2.4" stroke="var(--dead)" stroke-width="0.6"/></pattern></defs>
+      <rect x="3" y="3" width="70" height="100" fill="url(#h5)" stroke="currentColor" stroke-width="0.6" opacity=".8"/>
+      <g opacity=".3">
+        <rect x="3" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="25" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="47" y="3" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="3" y="20" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="25" y="20" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+        <rect x="47" y="20" width="22" height="17" fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.4"/>
+      </g>
+      <g fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="0.5">
+        <rect x="3" y="37" width="17" height="22"/><rect x="20" y="37" width="17" height="22"/>
+        <rect x="37" y="37" width="17" height="22"/><rect x="54" y="37" width="17" height="22"/>
+        <rect x="3" y="59" width="17" height="22"/><rect x="20" y="59" width="17" height="22"/>
+        <rect x="37" y="59" width="17" height="22"/><rect x="54" y="59" width="17" height="22"/>
+        <rect x="3" y="81" width="17" height="22"/><rect x="20" y="81" width="17" height="22"/>
+        <rect x="37" y="81" width="17" height="22"/><rect x="54" y="81" width="17" height="22"/>
+      </g>
+    </svg>
+    <div class="cap">شبكة <span class="num">4 × 3 = 12</span> قطعة بالوضع الأصلي</div>
+  </div>
+  <div>
+    <table>
+      <thead><tr><th>المرشَّح</th><th>المعادلة</th><th class="n">القطع</th></tr></thead>
+      <tbody>
+        <tr class="win"><td>① ملء أصلي</td><td class="ltr">⌊68÷17⌋ × ⌊66÷22⌋ = 4 × 3</td><td class="n">12</td></tr>
+        <tr><td>② ملء مُدار</td><td class="ltr">⌊68÷22⌋ × ⌊66÷17⌋ = 3 × 3</td><td class="n">9</td></tr>
+        <tr><td>③ أفضل قصّة عمودية</td><td class="ltr">f(17,66) + f(51,66) = 3 + 9</td><td class="n">12</td></tr>
+        <tr><td>④ أفضل قصّة أفقية</td><td class="ltr">f(68,22) + f(68,44) = 4 + 8</td><td class="n">12</td></tr>
+      </tbody>
+    </table>
+    <p style="font-size:.87rem;color:var(--muted)">
+      مستطيل مثاليّ: <span class="num">68 = 4×17</span> بالضبط،
+      و<span class="num">66 = 3×22</span> بالضبط. لا باقٍ أصلاً.
+    </p>
+    <div class="next">
+      <b>الانتقال:</b> المرشَّحون الأربعة متعادلون عند <span class="num">12</span>،
+      فيفوز ① — القصّ لا يضيف شيئاً، ويضيف كتلاً وعملاً.
+      <b>الفرع انتهى</b>، وانتهى البحث كلّه معه.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ 8 ═══════════════════════ -->
+<h2>الخطوة 8 — تجميع النتيجة</h2>
+<div class="step">
+  <div>
+    <svg viewBox="0 0 76 106" role="img" aria-label="النتيجة النهائية">
+      <defs><pattern id="h6" width="2.4" height="2.4" patternTransform="rotate(45)" patternUnits="userSpaceOnUse">
+        <line x1="0" y1="0" x2="0" y2="2.4" stroke="var(--dead)" stroke-width="0.6"/></pattern></defs>
+      <rect x="3" y="3" width="70" height="100" fill="url(#h6)" stroke="currentColor" stroke-width="0.7"/>
+      <g fill="var(--kraft-soft)" stroke="var(--kraft)" stroke-width="0.5">
+        <rect x="3" y="3" width="22" height="17"/><rect x="25" y="3" width="22" height="17"/><rect x="47" y="3" width="22" height="17"/>
+        <rect x="3" y="20" width="22" height="17"/><rect x="25" y="20" width="22" height="17"/><rect x="47" y="20" width="22" height="17"/>
+      </g>
+      <g fill="var(--primary-soft)" stroke="var(--primary)" stroke-width="0.5">
+        <rect x="3" y="37" width="17" height="22"/><rect x="20" y="37" width="17" height="22"/>
+        <rect x="37" y="37" width="17" height="22"/><rect x="54" y="37" width="17" height="22"/>
+        <rect x="3" y="59" width="17" height="22"/><rect x="20" y="59" width="17" height="22"/>
+        <rect x="37" y="59" width="17" height="22"/><rect x="54" y="59" width="17" height="22"/>
+        <rect x="3" y="81" width="17" height="22"/><rect x="20" y="81" width="17" height="22"/>
+        <rect x="37" y="81" width="17" height="22"/><rect x="54" y="81" width="17" height="22"/>
+      </g>
+      <line x1="3" y1="20" x2="73" y2="20" stroke="var(--bad)" stroke-width="1" stroke-dasharray="2.6 1.6" stroke-linecap="round"/>
+      <line x1="3" y1="37" x2="73" y2="37" stroke="var(--bad)" stroke-width="0.7" stroke-dasharray="2.6 1.6" stroke-linecap="round"/>
+    </svg>
+    <div class="cap">
+      <span style="color:var(--kraft)">■</span> 6 مُدارة ·
+      <span style="color:var(--primary)">■</span> 12 أصلية ·
+      <span style="color:var(--bad)">┄</span> القصّتان الكبريان
+    </div>
+  </div>
+  <div>
+<pre>‏f(68,100) = f(68,17) + f(68,83)
+          = 3        + [ f(68,17) + f(68,66) ]
+          = 3        + [ 3        + 12       ]
+          = 18 قطعة
+
+الهدر = (7,000 − 18 × 374) × 100 ÷ 7,000
+      = (7,000 − 6,732) × 100 ÷ 7,000
+      =  268 × 100 ÷ 7,000
+      =  3.83 %   →  3 %   (يُقطع لا يُقرَّب)
+
+18 = السقف النظري  ⇒  مُثبَت أنه الأفضل</pre>
+    <div class="kpi">
+      <div><span>القطع</span><strong class="ok">18</strong></div>
+      <div><span>الهدر</span><strong class="ok">3%</strong></div>
+      <div><span>القصّات</span><strong>11</strong></div>
+      <div><span>الكتل</span><strong>3</strong></div>
+    </div>
+    <div class="note">
+      <b>القصّات 11 لا 2:</b> القصّتان الكبريان تفصلان الكتل الثلاث، ثم تحتاج كل كتلة
+      قصّات لتفتيت صفوفها وأعمدتها — <span class="ltr">(3−1)+(1−1)</span> مرتين
+      و<span class="ltr">(4−1)+(3−1)</span> للشبكة ⇒ <span class="num">2+2+2+5 = 11</span>.
+    </div>
+  </div>
+</div>
+
+<!-- ═══════════════════════ 9 ═══════════════════════ -->
+<h2>لماذا تعجز الأنماط الثلاثة هنا</h2>
+<div class="card">
+  <table>
+    <thead><tr><th>النمط</th><th>الحساب</th><th class="n">القطع</th></tr></thead>
+    <tbody>
+      <tr><td>الأول — شبكة مباشرة</td><td class="ltr">4×4 = 16، والباقي 100−88 = 12 &lt; 17</td><td class="n">16</td></tr>
+      <tr><td>الثاني — مُدار 90°</td><td class="ltr">⌊100÷17⌋ × ⌊70÷22⌋ = 5×3 = 15</td><td class="n">15</td></tr>
+      <tr><td>الثالث — مختلط</td><td class="ltr">70 − (4−1)×17 = 19 &lt; 22 ⇒ الشرط لم يتحقّق</td><td class="n">0</td></tr>
+      <tr class="win"><td>الخوارزمية</td><td>شريطان متتاليان + شبكة</td><td class="n">18</td></tr>
+    </tbody>
+  </table>
+  <p>
+    الأنماط الثلاثة كلّها مبنيّة على الشكل نفسه: <b>شبكة واحدة كبيرة، ثم شريط واحد متبقٍّ يُملأ</b>.
+    وهذا اللوح يحتاج <b>شريطين</b>. لا يوجد في بنية أيٍّ منها مكان للشريط الثاني، فتقف عند 16.
+  </p>
+  <p>
+    والخوارزمية لم «تكتشف» شيئاً عبقرياً: هي جرّبت القصّ مرّتين لأنها لا تحدّ نفسها بعدد القصّات.
+    ولهذا السبب نفسه تحتاج <span class="num">11</span> قصّة و<span class="num">3</span> كتل بدل
+    كتلتين — وهذا ثمنٌ يُدفع على الطاولة.
+  </p>
+</div>
+
+<!-- ═══════════════════════ 10 ═══════════════════════ -->
+<h2>جدول الانتقالات كاملاً</h2>
+<div class="card">
+  <table>
+    <thead>
+      <tr><th>#</th><th>الحالة</th><th class="n">①</th><th class="n">②</th><th class="n">③</th><th class="n">④</th><th>الفائز</th><th class="n">القيمة</th><th>ينتقل إلى</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>4</td><td class="ltr">f(68,100)</td><td class="n">16</td><td class="n">15</td><td class="n">17</td><td class="n">18</td><td>④ قصّ أفقي عند 17</td><td class="n">18</td><td class="ltr">f(68,17) + f(68,83)</td></tr>
+      <tr><td>5</td><td class="ltr">f(68,17)</td><td class="n">0</td><td class="n">3</td><td class="n">3</td><td class="n">—</td><td>② ملء مُدار 3×1</td><td class="n">3</td><td>ورقة — انتهى</td></tr>
+      <tr><td>6</td><td class="ltr">f(68,83)</td><td class="n">12</td><td class="n">12</td><td class="n">14</td><td class="n">15</td><td>④ قصّ أفقي عند 17</td><td class="n">15</td><td class="ltr">f(68,17) + f(68,66)</td></tr>
+      <tr><td>6′</td><td class="ltr">f(68,17)</td><td colspan="4" class="n">من الذاكرة</td><td>② ملء مُدار 3×1</td><td class="n">3</td><td>ورقة — انتهى</td></tr>
+      <tr><td>7</td><td class="ltr">f(68,66)</td><td class="n">12</td><td class="n">9</td><td class="n">12</td><td class="n">12</td><td>① ملء أصلي 4×3</td><td class="n">12</td><td>ورقة — انتهى</td></tr>
+    </tbody>
+  </table>
+  <p style="font-size:.88rem;color:var(--muted)">
+    خمس عُقد على المسار الفائز. أما البحث كلّه فزار <span class="num">66</span> حالة من
+    <span class="num">209</span> ممكنة، بـ <span class="num">453</span> نداء منها
+    <span class="num">387</span> استُردَّت من الذاكرة، وجرّب <span class="num">226</span> موضع قصّ.
+  </p>
+</div>
+
+<footer>
+  وُلِّدت الأرقام كلّها من تتبُّع فعليّ لـ <code>computeOptimalTafsel(17, 22, 70, 100)</code>
+  في <code class="ltr">packages/domain/src/optimal-tafsel.ts</code>.
+  <br>
+  تذكير: الحساب يفترض اللوح كلّه صالحاً وسكّيناً لا تأكل شيئاً — بلا هامش ماسك ولا خلوص قصّ.
+</footer>
+
+</div>
+</body>
+</html>

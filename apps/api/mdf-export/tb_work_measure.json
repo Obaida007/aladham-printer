@@ -1,0 +1,1379 @@
+﻿[
+    {
+        "id":  2,
+        "qeyas1":  50,
+        "qeyas2":  70,
+        "repeat":  "8",
+        "template_number":  "59",
+        "measure":  "5a",
+        "gramag":  "295"
+    },
+    {
+        "id":  3,
+        "qeyas1":  45.5,
+        "qeyas2":  60,
+        "repeat":  "8",
+        "template_number":  "362",
+        "measure":  "5",
+        "gramag":  "270"
+    },
+    {
+        "id":  4,
+        "qeyas1":  65,
+        "qeyas2":  44.5,
+        "repeat":  "10",
+        "template_number":  "63",
+        "measure":  "5A",
+        "gramag":  "270"
+    },
+    {
+        "id":  5,
+        "qeyas1":  46,
+        "qeyas2":  64,
+        "repeat":  "4",
+        "template_number":  "74",
+        "measure":  "5A",
+        "gramag":  "300"
+    },
+    {
+        "id":  6,
+        "qeyas1":  645,
+        "qeyas2":  50,
+        "repeat":  "8",
+        "template_number":  "77",
+        "measure":  "30قرص",
+        "gramag":  "300"
+    },
+    {
+        "id":  7,
+        "qeyas1":  31,
+        "qeyas2":  38,
+        "repeat":  "1",
+        "template_number":  "85",
+        "measure":  "100 A",
+        "gramag":  "250"
+    },
+    {
+        "id":  8,
+        "qeyas1":  46,
+        "qeyas2":  67,
+        "repeat":  "44",
+        "template_number":  "74",
+        "measure":  "25A",
+        "gramag":  "250"
+    },
+    {
+        "id":  9,
+        "qeyas1":  59,
+        "qeyas2":  36,
+        "repeat":  "1",
+        "template_number":  "75",
+        "measure":  "100A",
+        "gramag":  "275"
+    },
+    {
+        "id":  11,
+        "qeyas1":  70,
+        "qeyas2":  43,
+        "repeat":  "18",
+        "template_number":  "359",
+        "measure":  "1فيال",
+        "gramag":  "250"
+    },
+    {
+        "id":  12,
+        "qeyas1":  59,
+        "qeyas2":  43,
+        "repeat":  "15",
+        "template_number":  "359",
+        "measure":  "1فيال",
+        "gramag":  "250"
+    },
+    {
+        "id":  13,
+        "qeyas1":  45,
+        "qeyas2":  70,
+        "repeat":  "8",
+        "template_number":  "376",
+        "measure":  "1فيال",
+        "gramag":  "275"
+    },
+    {
+        "id":  14,
+        "qeyas1":  42,
+        "qeyas2":  65,
+        "repeat":  "8",
+        "template_number":  "30",
+        "measure":  "1",
+        "gramag":  "300"
+    },
+    {
+        "id":  15,
+        "qeyas1":  42,
+        "qeyas2":  67,
+        "repeat":  "10",
+        "template_number":  "364",
+        "measure":  "10",
+        "gramag":  "275"
+    },
+    {
+        "id":  16,
+        "qeyas1":  59,
+        "qeyas2":  45,
+        "repeat":  "8",
+        "template_number":  "296",
+        "measure":  "20",
+        "gramag":  "275"
+    },
+    {
+        "id":  17,
+        "qeyas1":  30,
+        "qeyas2":  68,
+        "repeat":  "5",
+        "template_number":  "322",
+        "measure":  "10",
+        "gramag":  "275"
+    },
+    {
+        "id":  18,
+        "qeyas1":  41,
+        "qeyas2":  70,
+        "repeat":  "10",
+        "template_number":  "324",
+        "measure":  "12",
+        "gramag":  "275"
+    },
+    {
+        "id":  19,
+        "qeyas1":  40,
+        "qeyas2":  64,
+        "repeat":  "10",
+        "template_number":  "76",
+        "measure":  "20",
+        "gramag":  "275"
+    },
+    {
+        "id":  20,
+        "qeyas1":  66,
+        "qeyas2":  50,
+        "repeat":  "8",
+        "template_number":  "66",
+        "measure":  "50",
+        "gramag":  "275"
+    },
+    {
+        "id":  21,
+        "qeyas1":  40,
+        "qeyas2":  58,
+        "repeat":  "1",
+        "template_number":  "367",
+        "measure":  "250",
+        "gramag":  "400"
+    },
+    {
+        "id":  22,
+        "qeyas1":  333,
+        "qeyas2":  70,
+        "repeat":  "1",
+        "template_number":  "70",
+        "measure":  "500",
+        "gramag":  "400"
+    },
+    {
+        "id":  23,
+        "qeyas1":  60,
+        "qeyas2":  485,
+        "repeat":  "15",
+        "template_number":  "71",
+        "measure":  "4",
+        "gramag":  "250"
+    },
+    {
+        "id":  26,
+        "qeyas1":  63,
+        "qeyas2":  50,
+        "repeat":  "20",
+        "template_number":  "69",
+        "measure":  "10قرص",
+        "gramag":  "250"
+    },
+    {
+        "id":  27,
+        "qeyas1":  63,
+        "qeyas2":  50,
+        "repeat":  "20",
+        "template_number":  "69",
+        "measure":  "20قرص",
+        "gramag":  "250"
+    },
+    {
+        "id":  28,
+        "qeyas1":  63,
+        "qeyas2":  50,
+        "repeat":  "20",
+        "template_number":  "69",
+        "measure":  "30قرص",
+        "gramag":  "250"
+    },
+    {
+        "id":  29,
+        "qeyas1":  44,
+        "qeyas2":  70,
+        "repeat":  "15",
+        "template_number":  "19",
+        "measure":  "20قرص",
+        "gramag":  "275"
+    },
+    {
+        "id":  30,
+        "qeyas1":  45,
+        "qeyas2":  30,
+        "repeat":  "6",
+        "template_number":  "309",
+        "measure":  "اقراص",
+        "gramag":  "250"
+    },
+    {
+        "id":  31,
+        "qeyas1":  70,
+        "qeyas2":  455,
+        "repeat":  "24",
+        "template_number":  "87",
+        "measure":  "20",
+        "gramag":  "250"
+    },
+    {
+        "id":  32,
+        "qeyas1":  62,
+        "qeyas2":  38,
+        "repeat":  "6",
+        "template_number":  "269",
+        "measure":  "20",
+        "gramag":  "250"
+    },
+    {
+        "id":  33,
+        "qeyas1":  45,
+        "qeyas2":  60,
+        "repeat":  "8",
+        "template_number":  "349",
+        "measure":  "30",
+        "gramag":  "300"
+    },
+    {
+        "id":  34,
+        "qeyas1":  63,
+        "qeyas2":  48,
+        "repeat":  "12",
+        "template_number":  "82",
+        "measure":  "30",
+        "gramag":  "300"
+    },
+    {
+        "id":  35,
+        "qeyas1":  63,
+        "qeyas2":  48,
+        "repeat":  "12",
+        "template_number":  "82",
+        "measure":  "40",
+        "gramag":  "300"
+    },
+    {
+        "id":  36,
+        "qeyas1":  66,
+        "qeyas2":  415,
+        "repeat":  "6",
+        "template_number":  "218",
+        "measure":  "40",
+        "gramag":  "315"
+    },
+    {
+        "id":  37,
+        "qeyas1":  69,
+        "qeyas2":  515,
+        "repeat":  "6",
+        "template_number":  "219",
+        "measure":  "40",
+        "gramag":  "350"
+    },
+    {
+        "id":  38,
+        "qeyas1":  65,
+        "qeyas2":  41,
+        "repeat":  "15",
+        "template_number":  "60",
+        "measure":  "50",
+        "gramag":  "270"
+    },
+    {
+        "id":  39,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "30",
+        "template_number":  "15",
+        "measure":  "5غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  40,
+        "qeyas1":  47,
+        "qeyas2":  70,
+        "repeat":  "16",
+        "template_number":  "68",
+        "measure":  "20غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  41,
+        "qeyas1":  46,
+        "qeyas2":  61,
+        "repeat":  "9",
+        "template_number":  "67",
+        "measure":  "40غ",
+        "gramag":  "300"
+    },
+    {
+        "id":  42,
+        "qeyas1":  46,
+        "qeyas2":  56,
+        "repeat":  "8",
+        "template_number":  "62",
+        "measure":  "6",
+        "gramag":  "275"
+    },
+    {
+        "id":  43,
+        "qeyas1":  48,
+        "qeyas2":  60,
+        "repeat":  "8",
+        "template_number":  "72",
+        "measure":  "10",
+        "gramag":  "270"
+    },
+    {
+        "id":  44,
+        "qeyas1":  50,
+        "qeyas2":  70,
+        "repeat":  "12",
+        "template_number":  "80",
+        "measure":  "50",
+        "gramag":  "275"
+    },
+    {
+        "id":  46,
+        "qeyas1":  50,
+        "qeyas2":  70,
+        "repeat":  "9",
+        "template_number":  "81",
+        "measure":  "70غ",
+        "gramag":  "275"
+    },
+    {
+        "id":  47,
+        "qeyas1":  50,
+        "qeyas2":  70,
+        "repeat":  "15",
+        "template_number":  "73",
+        "measure":  "10",
+        "gramag":  "275"
+    },
+    {
+        "id":  48,
+        "qeyas1":  64,
+        "qeyas2":  50,
+        "repeat":  "12",
+        "template_number":  "83",
+        "measure":  "12",
+        "gramag":  "275"
+    },
+    {
+        "id":  49,
+        "qeyas1":  60,
+        "qeyas2":  43,
+        "repeat":  "6",
+        "template_number":  "7",
+        "measure":  "",
+        "gramag":  "340"
+    },
+    {
+        "id":  50,
+        "qeyas1":  67,
+        "qeyas2":  37,
+        "repeat":  "3",
+        "template_number":  "337",
+        "measure":  "60مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  51,
+        "qeyas1":  50,
+        "qeyas2":  64,
+        "repeat":  "6",
+        "template_number":  "323",
+        "measure":  "60م",
+        "gramag":  "350"
+    },
+    {
+        "id":  52,
+        "qeyas1":  50,
+        "qeyas2":  67,
+        "repeat":  "6",
+        "template_number":  "ملعقة/327",
+        "measure":  "100مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  53,
+        "qeyas1":  46,
+        "qeyas2":  67,
+        "repeat":  "6",
+        "template_number":  "86",
+        "measure":  "100مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  54,
+        "qeyas1":  46,
+        "qeyas2":  67,
+        "repeat":  "6",
+        "template_number":  "86",
+        "measure":  "60 مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  55,
+        "qeyas1":  355,
+        "qeyas2":  465,
+        "repeat":  "12",
+        "template_number":  "65",
+        "measure":  "1A",
+        "gramag":  "275"
+    },
+    {
+        "id":  56,
+        "qeyas1":  48,
+        "qeyas2":  68,
+        "repeat":  "24",
+        "template_number":  "302",
+        "measure":  "1A",
+        "gramag":  "275"
+    },
+    {
+        "id":  57,
+        "qeyas1":  41,
+        "qeyas2":  70,
+        "repeat":  "10",
+        "template_number":  "360",
+        "measure":  "6",
+        "gramag":  "300"
+    },
+    {
+        "id":  58,
+        "qeyas1":  70,
+        "qeyas2":  40,
+        "repeat":  "10",
+        "template_number":  "343",
+        "measure":  "10",
+        "gramag":  "300"
+    },
+    {
+        "id":  59,
+        "qeyas1":  62,
+        "qeyas2":  43,
+        "repeat":  "8",
+        "template_number":  "344",
+        "measure":  "20",
+        "gramag":  "300"
+    },
+    {
+        "id":  60,
+        "qeyas1":  45,
+        "qeyas2":  70,
+        "repeat":  "10",
+        "template_number":  "84",
+        "measure":  "30",
+        "gramag":  "300"
+    },
+    {
+        "id":  61,
+        "qeyas1":  395,
+        "qeyas2":  70,
+        "repeat":  "12",
+        "template_number":  "11",
+        "measure":  "20",
+        "gramag":  "300"
+    },
+    {
+        "id":  62,
+        "qeyas1":  31,
+        "qeyas2":  40,
+        "repeat":  "4",
+        "template_number":  "185",
+        "measure":  "20",
+        "gramag":  "300"
+    },
+    {
+        "id":  64,
+        "qeyas1":  32,
+        "qeyas2":  50,
+        "repeat":  "6",
+        "template_number":  "29",
+        "measure":  "10",
+        "gramag":  "300"
+    },
+    {
+        "id":  65,
+        "qeyas1":  42,
+        "qeyas2":  66,
+        "repeat":  "15",
+        "template_number":  "346",
+        "measure":  "20",
+        "gramag":  "250"
+    },
+    {
+        "id":  66,
+        "qeyas1":  50,
+        "qeyas2":  68,
+        "repeat":  "24",
+        "template_number":  "6",
+        "measure":  "20",
+        "gramag":  "250"
+    },
+    {
+        "id":  67,
+        "qeyas1":  48,
+        "qeyas2":  64,
+        "repeat":  "20",
+        "template_number":  "33",
+        "measure":  "20",
+        "gramag":  "250"
+    },
+    {
+        "id":  68,
+        "qeyas1":  495,
+        "qeyas2":  69,
+        "repeat":  "12",
+        "template_number":  "345",
+        "measure":  "20",
+        "gramag":  "275"
+    },
+    {
+        "id":  69,
+        "qeyas1":  36,
+        "qeyas2":  55,
+        "repeat":  "6",
+        "template_number":  "2",
+        "measure":  "20 ",
+        "gramag":  "300"
+    },
+    {
+        "id":  70,
+        "qeyas1":  55,
+        "qeyas2":  36,
+        "repeat":  "6",
+        "template_number":  "2",
+        "measure":  "30قرص",
+        "gramag":  "300"
+    },
+    {
+        "id":  71,
+        "qeyas1":  50,
+        "qeyas2":  31,
+        "repeat":  "1",
+        "template_number":  "25",
+        "measure":  "30",
+        "gramag":  "300"
+    },
+    {
+        "id":  72,
+        "qeyas1":  32,
+        "qeyas2":  46,
+        "repeat":  "6",
+        "template_number":  "27",
+        "measure":  "30",
+        "gramag":  "270"
+    },
+    {
+        "id":  73,
+        "qeyas1":  63,
+        "qeyas2":  50,
+        "repeat":  "20",
+        "template_number":  "69",
+        "measure":  "30 ",
+        "gramag":  "270"
+    },
+    {
+        "id":  74,
+        "qeyas1":  35,
+        "qeyas2":  50,
+        "repeat":  "6",
+        "template_number":  "23",
+        "measure":  "50",
+        "gramag":  "270"
+    },
+    {
+        "id":  75,
+        "qeyas1":  29,
+        "qeyas2":  52,
+        "repeat":  "1",
+        "template_number":  "24",
+        "measure":  "500",
+        "gramag":  "400"
+    },
+    {
+        "id":  76,
+        "qeyas1":  31,
+        "qeyas2":  39,
+        "repeat":  "6",
+        "template_number":  "188",
+        "measure":  "4",
+        "gramag":  "275"
+    },
+    {
+        "id":  77,
+        "qeyas1":  35,
+        "qeyas2":  52,
+        "repeat":  "9",
+        "template_number":  "12",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  80,
+        "qeyas1":  40,
+        "qeyas2":  68,
+        "repeat":  "15",
+        "template_number":  "13",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  81,
+        "qeyas1":  49,
+        "qeyas2":  60,
+        "repeat":  "12",
+        "template_number":  "14",
+        "measure":  "6بويضات",
+        "gramag":  "275"
+    },
+    {
+        "id":  82,
+        "qeyas1":  57,
+        "qeyas2":  41,
+        "repeat":  "9",
+        "template_number":  "17",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  83,
+        "qeyas1":  45,
+        "qeyas2":  67,
+        "repeat":  "16",
+        "template_number":  "21",
+        "measure":  "20غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  84,
+        "qeyas1":  333,
+        "qeyas2":  70,
+        "repeat":  "1",
+        "template_number":  "70",
+        "measure":  "500كبسولة",
+        "gramag":  "400"
+    },
+    {
+        "id":  85,
+        "qeyas1":  30,
+        "qeyas2":  40,
+        "repeat":  "4",
+        "template_number":  "312/B",
+        "measure":  "اقراص",
+        "gramag":  "275"
+    },
+    {
+        "id":  86,
+        "qeyas1":  33,
+        "qeyas2":  43,
+        "repeat":  "4",
+        "template_number":  "312/A",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  87,
+        "qeyas1":  39,
+        "qeyas2":  21,
+        "repeat":  "3",
+        "template_number":  "313/A",
+        "measure":  "20 قرص",
+        "gramag":  "275"
+    },
+    {
+        "id":  88,
+        "qeyas1":  40,
+        "qeyas2":  30,
+        "repeat":  "9",
+        "template_number":  "310/M",
+        "measure":  "5غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  89,
+        "qeyas1":  40,
+        "qeyas2":  30,
+        "repeat":  "30",
+        "template_number":  "309/2",
+        "measure":  "50قرص",
+        "gramag":  "250"
+    },
+    {
+        "id":  90,
+        "qeyas1":  44,
+        "qeyas2":  19,
+        "repeat":  "3",
+        "template_number":  "315/1",
+        "measure":  "100قرص",
+        "gramag":  "300"
+    },
+    {
+        "id":  91,
+        "qeyas1":  45,
+        "qeyas2":  30,
+        "repeat":  "6",
+        "template_number":  "309/1",
+        "measure":  "10قرص",
+        "gramag":  "270"
+    },
+    {
+        "id":  92,
+        "qeyas1":  39,
+        "qeyas2":  25,
+        "repeat":  "6",
+        "template_number":  "310/A",
+        "measure":  "20قرص",
+        "gramag":  "245"
+    },
+    {
+        "id":  95,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "12",
+        "template_number":  "80",
+        "measure":  "50 قرص",
+        "gramag":  "275"
+    },
+    {
+        "id":  96,
+        "qeyas1":  52,
+        "qeyas2":  54,
+        "repeat":  "2",
+        "template_number":  "24",
+        "measure":  "500 قرص",
+        "gramag":  "400"
+    },
+    {
+        "id":  97,
+        "qeyas1":  50,
+        "qeyas2":  66,
+        "repeat":  "8",
+        "template_number":  "66",
+        "measure":  "50 كبسولة",
+        "gramag":  "275"
+    },
+    {
+        "id":  98,
+        "qeyas1":  67,
+        "qeyas2":  51,
+        "repeat":  "6",
+        "template_number":  "187",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  99,
+        "qeyas1":  50,
+        "qeyas2":  67,
+        "repeat":  "6",
+        "template_number":  "321",
+        "measure":  "100مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  100,
+        "qeyas1":  70,
+        "qeyas2":  45,
+        "repeat":  "8",
+        "template_number":  "376",
+        "measure":  "1",
+        "gramag":  "250"
+    },
+    {
+        "id":  101,
+        "qeyas1":  67,
+        "qeyas2":  50,
+        "repeat":  "6",
+        "template_number":  "327",
+        "measure":  "100مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  102,
+        "qeyas1":  66,
+        "qeyas2":  50,
+        "repeat":  "16",
+        "template_number":  "31",
+        "measure":  "10غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  103,
+        "qeyas1":  40,
+        "qeyas2":  60,
+        "repeat":  "9",
+        "template_number":  "32",
+        "measure":  "30غ",
+        "gramag":  "275"
+    },
+    {
+        "id":  104,
+        "qeyas1":  51,
+        "qeyas2":  61,
+        "repeat":  "9",
+        "template_number":  "التصدير34",
+        "measure":  "30غ",
+        "gramag":  "300"
+    },
+    {
+        "id":  105,
+        "qeyas1":  51,
+        "qeyas2":  61,
+        "repeat":  "9",
+        "template_number":  "94",
+        "measure":  "30غ",
+        "gramag":  "300"
+    },
+    {
+        "id":  106,
+        "qeyas1":  50,
+        "qeyas2":  70,
+        "repeat":  "9",
+        "template_number":  "35",
+        "measure":  "50غ",
+        "gramag":  "300"
+    },
+    {
+        "id":  107,
+        "qeyas1":  44,
+        "qeyas2":  64,
+        "repeat":  "9",
+        "template_number":  "38",
+        "measure":  "40غ",
+        "gramag":  "270"
+    },
+    {
+        "id":  108,
+        "qeyas1":  35,
+        "qeyas2":  50,
+        "repeat":  "10",
+        "template_number":  "39",
+        "measure":  "3بويضات",
+        "gramag":  "270"
+    },
+    {
+        "id":  109,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "20",
+        "template_number":  "369",
+        "measure":  "10غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  110,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "12",
+        "template_number":  "1",
+        "measure":  "40غ",
+        "gramag":  "275"
+    },
+    {
+        "id":  112,
+        "qeyas1":  70,
+        "qeyas2":  44,
+        "repeat":  "6",
+        "template_number":  "354",
+        "measure":  "100مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  113,
+        "qeyas1":  695,
+        "qeyas2":  295,
+        "repeat":  "3",
+        "template_number":  "375",
+        "measure":  "125مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  114,
+        "qeyas1":  39,
+        "qeyas2":  22,
+        "repeat":  "1",
+        "template_number":  "347",
+        "measure":  "50مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  115,
+        "qeyas1":  46,
+        "qeyas2":  25,
+        "repeat":  "1",
+        "template_number":  "347",
+        "measure":  "100مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  116,
+        "qeyas1":  67,
+        "qeyas2":  39,
+        "repeat":  "4",
+        "template_number":  "357",
+        "measure":  "50مل",
+        "gramag":  "350"
+    },
+    {
+        "id":  117,
+        "qeyas1":  70,
+        "qeyas2":  44,
+        "repeat":  "1",
+        "template_number":  "330",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  118,
+        "qeyas1":  46,
+        "qeyas2":  28,
+        "repeat":  "1",
+        "template_number":  "262",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  119,
+        "qeyas1":  54,
+        "qeyas2":  38,
+        "repeat":  "1",
+        "template_number":  "165",
+        "measure":  "",
+        "gramag":  "385"
+    },
+    {
+        "id":  120,
+        "qeyas1":  55,
+        "qeyas2":  37,
+        "repeat":  "1",
+        "template_number":  "166",
+        "measure":  "",
+        "gramag":  "385"
+    },
+    {
+        "id":  121,
+        "qeyas1":  65,
+        "qeyas2":  44,
+        "repeat":  "1",
+        "template_number":  "167",
+        "measure":  "",
+        "gramag":  "400"
+    },
+    {
+        "id":  122,
+        "qeyas1":  73,
+        "qeyas2":  48,
+        "repeat":  "1",
+        "template_number":  "168",
+        "measure":  "",
+        "gramag":  "400"
+    },
+    {
+        "id":  123,
+        "qeyas1":  45,
+        "qeyas2":  44,
+        "repeat":  "1",
+        "template_number":  "226",
+        "measure":  "",
+        "gramag":  "400"
+    },
+    {
+        "id":  124,
+        "qeyas1":  67,
+        "qeyas2":  35,
+        "repeat":  "2",
+        "template_number":  "249",
+        "measure":  "",
+        "gramag":  "400"
+    },
+    {
+        "id":  125,
+        "qeyas1":  50,
+        "qeyas2":  29,
+        "repeat":  "8",
+        "template_number":  "50",
+        "measure":  "",
+        "gramag":  "250"
+    },
+    {
+        "id":  126,
+        "qeyas1":  66,
+        "qeyas2":  48,
+        "repeat":  "8",
+        "template_number":  "51",
+        "measure":  "",
+        "gramag":  "250"
+    },
+    {
+        "id":  127,
+        "qeyas1":  52,
+        "qeyas2":  27,
+        "repeat":  "3",
+        "template_number":  "160",
+        "measure":  "",
+        "gramag":  "250"
+    },
+    {
+        "id":  128,
+        "qeyas1":  47,
+        "qeyas2":  23,
+        "repeat":  "3",
+        "template_number":  "192",
+        "measure":  "",
+        "gramag":  "250"
+    },
+    {
+        "id":  129,
+        "qeyas1":  50,
+        "qeyas2":  35,
+        "repeat":  "6",
+        "template_number":  "52",
+        "measure":  "",
+        "gramag":  "270"
+    },
+    {
+        "id":  130,
+        "qeyas1":  47,
+        "qeyas2":  31,
+        "repeat":  "6",
+        "template_number":  "248",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  131,
+        "qeyas1":  52,
+        "qeyas2":  23,
+        "repeat":  "4",
+        "template_number":  "186/1",
+        "measure":  "",
+        "gramag":  "270"
+    },
+    {
+        "id":  132,
+        "qeyas1":  45,
+        "qeyas2":  23,
+        "repeat":  "3",
+        "template_number":  "186/2",
+        "measure":  "",
+        "gramag":  "270"
+    },
+    {
+        "id":  133,
+        "qeyas1":  46,
+        "qeyas2":  23,
+        "repeat":  "3",
+        "template_number":  "254",
+        "measure":  "",
+        "gramag":  "270"
+    },
+    {
+        "id":  134,
+        "qeyas1":  43,
+        "qeyas2":  32,
+        "repeat":  "6",
+        "template_number":  "316",
+        "measure":  "",
+        "gramag":  "270"
+    },
+    {
+        "id":  135,
+        "qeyas1":  57,
+        "qeyas2":  41,
+        "repeat":  "9",
+        "template_number":  "263",
+        "measure":  "30غ",
+        "gramag":  "275"
+    },
+    {
+        "id":  136,
+        "qeyas1":  69,
+        "qeyas2":  50,
+        "repeat":  "9",
+        "template_number":  "246",
+        "measure":  "50غ",
+        "gramag":  "300"
+    },
+    {
+        "id":  137,
+        "qeyas1":  40,
+        "qeyas2":  26,
+        "repeat":  "3",
+        "template_number":  "314",
+        "measure":  "",
+        "gramag":  "300"
+    },
+    {
+        "id":  138,
+        "qeyas1":  52,
+        "qeyas2":  36,
+        "repeat":  "9",
+        "template_number":  "162",
+        "measure":  "20غ",
+        "gramag":  "275"
+    },
+    {
+        "id":  139,
+        "qeyas1":  72,
+        "qeyas2":  51,
+        "repeat":  "30",
+        "template_number":  "272",
+        "measure":  "5غ",
+        "gramag":  "250"
+    },
+    {
+        "id":  140,
+        "qeyas1":  66,
+        "qeyas2":  50,
+        "repeat":  "15",
+        "template_number":  "16",
+        "measure":  "8تحاميل",
+        "gramag":  "275"
+    },
+    {
+        "id":  141,
+        "qeyas1":  64,
+        "qeyas2":  50,
+        "repeat":  "15",
+        "template_number":  "270",
+        "measure":  "8تحاميل",
+        "gramag":  "275"
+    },
+    {
+        "id":  142,
+        "qeyas1":  40,
+        "qeyas2":  32,
+        "repeat":  "6",
+        "template_number":  "313/T",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  143,
+        "qeyas1":  68,
+        "qeyas2":  485,
+        "repeat":  "15",
+        "template_number":  "18",
+        "measure":  "10تحاميل",
+        "gramag":  "275"
+    },
+    {
+        "id":  144,
+        "qeyas1":  48,
+        "qeyas2":  33,
+        "repeat":  "6",
+        "template_number":  "26",
+        "measure":  "10تحاميل",
+        "gramag":  "275"
+    },
+    {
+        "id":  145,
+        "qeyas1":  62,
+        "qeyas2":  52,
+        "repeat":  "12",
+        "template_number":  "193",
+        "measure":  "10تحاميل",
+        "gramag":  "300"
+    },
+    {
+        "id":  146,
+        "qeyas1":  445,
+        "qeyas2":  32,
+        "repeat":  "6",
+        "template_number":  "20",
+        "measure":  "",
+        "gramag":  "275"
+    },
+    {
+        "id":  147,
+        "qeyas1":  62,
+        "qeyas2":  40,
+        "repeat":  "8",
+        "template_number":  "356",
+        "measure":  "10بويضات",
+        "gramag":  "300"
+    },
+    {
+        "id":  148,
+        "qeyas1":  65,
+        "qeyas2":  42,
+        "repeat":  "15",
+        "template_number":  "301",
+        "measure":  "10مل قطرة",
+        "gramag":  "275"
+    },
+    {
+        "id":  150,
+        "qeyas1":  43,
+        "qeyas2":  25,
+        "repeat":  "6",
+        "template_number":  "311",
+        "measure":  "43",
+        "gramag":  "275"
+    },
+    {
+        "id":  151,
+        "qeyas1":  69,
+        "qeyas2":  50,
+        "repeat":  "24",
+        "template_number":  "10",
+        "measure":  "10مل قطرة",
+        "gramag":  "250"
+    },
+    {
+        "id":  152,
+        "qeyas1":  51,
+        "qeyas2":  28,
+        "repeat":  "1",
+        "template_number":  "40",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  153,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "8",
+        "template_number":  "41",
+        "measure":  "",
+        "gramag":  "300"
+    },
+    {
+        "id":  154,
+        "qeyas1":  45,
+        "qeyas2":  32,
+        "repeat":  "4",
+        "template_number":  "42",
+        "measure":  "",
+        "gramag":  "300"
+    },
+    {
+        "id":  155,
+        "qeyas1":  56,
+        "qeyas2":  32,
+        "repeat":  "1",
+        "template_number":  "43",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  156,
+        "qeyas1":  68,
+        "qeyas2":  38,
+        "repeat":  "1",
+        "template_number":  "44",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  157,
+        "qeyas1":  52,
+        "qeyas2":  30,
+        "repeat":  "1",
+        "template_number":  "45",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  158,
+        "qeyas1":  53,
+        "qeyas2":  30,
+        "repeat":  "1",
+        "template_number":  "46",
+        "measure":  "",
+        "gramag":  "350"
+    },
+    {
+        "id":  159,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "21",
+        "template_number":  "47",
+        "measure":  "",
+        "gramag":  "250"
+    },
+    {
+        "id":  160,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "10",
+        "template_number":  "48",
+        "measure":  "",
+        "gramag":  "300"
+    },
+    {
+        "id":  161,
+        "qeyas1":  75,
+        "qeyas2":  40,
+        "repeat":  "3",
+        "template_number":  "326",
+        "measure":  "",
+        "gramag":  "300"
+    },
+    {
+        "id":  162,
+        "qeyas1":  745,
+        "qeyas2":  50,
+        "repeat":  "2",
+        "template_number":  "53",
+        "measure":  "",
+        "gramag":  "325"
+    },
+    {
+        "id":  163,
+        "qeyas1":  70,
+        "qeyas2":  50,
+        "repeat":  "2",
+        "template_number":  "329",
+        "measure":  "",
+        "gramag":  "300"
+    },
+    {
+        "id":  164,
+        "qeyas1":  30,
+        "qeyas2":  29,
+        "repeat":  "1",
+        "template_number":  "317",
+        "measure":  "",
+        "gramag":  "325"
+    },
+    {
+        "id":  165,
+        "qeyas1":  34,
+        "qeyas2":  28,
+        "repeat":  "1",
+        "template_number":  "317",
+        "measure":  "",
+        "gramag":  "325"
+    }
+]

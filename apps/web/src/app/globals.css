@@ -1,0 +1,395 @@
+/* خطّان: «القاهرة» للواجهة كلها، وIBM Plex Mono للأرقام في الجداول.
+   يُحمَّلان عبر next/font/local من src/fonts، فلا طلب إلى الإنترنت
+   لا وقت البناء ولا وقت التشغيل. */
+
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+  ───────────────────────── الهوية البصرية ─────────────────────────
+  ثلاثة ألوان تمثّل الثقة والصنعة والهوية:
+
+    بيج دافئ        #fff2de   oklch(0.966 0.030 79)
+    أزرق ملكي داكن  #061bb0   oklch(0.363 0.223 265)
+    رمادي صناعي     #3d3e3d   oklch(0.363 0.002 145)
+
+  الأزرق والرمادي متساويان في الإضاءة (0.363) — اختيار مقصود في الهوية،
+  فالاثنان يتبادلان المواقع بالوزن نفسه.
+
+  الأزرق والرمادي يحملان الهوية في الوضعين: الأزرق أساسياً وشريطاً جانبياً،
+  والرمادي نصّاً في الفاتح وخلفيةً في الداكن.
+
+  البيج لون مرافق لا سطح: جُرِّب خلفيةً للصفحة فأصفرَّ الأبيض المجاور
+  واختلّ تناسق الجداول، فرجعت الخلفية الفاتحة محايدةً باردة. مكانه الطبيعي
+  في «الكرافت» — لون الكرتون نفسه — وفي تدرّجات التحذير.
+
+  الداكن لا يمكنه أخذ الأزرق بإضاءته الأصلية (0.363 على خلفية 0.2 لا يُقرأ)،
+  فتُرفع إضاءته مع الحفاظ على درجته 262–265: اللون نفسه عائلةً، ومقروء.
+*/
+
+:root {
+  --radius: 0.625rem;
+
+  /*
+    خلفية محايدة باردة لا بيج: البيج على مساحة الصفحة كلها يصفرّ الأبيض
+    المجاور ويضرب تناسق الجداول الكثيفة. يبقى البيج لوناً مرافقاً — في
+    الكرافت ولون الكرتون — لا سطحاً تُقرأ عليه آلاف الأرقام.
+  */
+  --background: oklch(0.985 0.002 250);
+  --foreground: oklch(0.363 0.002 145);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.363 0.002 145);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.363 0.002 145);
+
+  /* الأزرق الملكي كما هو في الهوية */
+  --primary: oklch(0.363 0.223 265);
+  --primary-foreground: oklch(0.99 0.004 250);
+
+  --secondary: oklch(0.96 0.006 250);
+  --secondary-foreground: oklch(0.33 0.005 250);
+  --muted: oklch(0.96 0.006 250);
+  --muted-foreground: oklch(0.52 0.008 250);
+  /* لون اللمس مشتقّ من الأزرق لا من البيج، فيبقى على درجة الهوية */
+  --accent: oklch(0.945 0.022 262);
+  --accent-foreground: oklch(0.33 0.08 265);
+  --destructive: oklch(0.52 0.2 27);
+  --destructive-foreground: oklch(0.99 0.005 250);
+  --border: oklch(0.91 0.008 250);
+  --input: oklch(0.91 0.008 250);
+  --ring: oklch(0.363 0.223 265);
+
+  /* دلالات خاصة بالمطبعة — الكرافت من عائلة البيج، فهو لون الكرتون نفسه */
+  --kraft: oklch(0.52 0.11 72);
+  --kraft-foreground: oklch(0.99 0.01 80);
+  --success: oklch(0.52 0.13 155);
+  --success-foreground: oklch(0.99 0.01 160);
+  --warning: oklch(0.7 0.15 76);
+  --warning-foreground: oklch(0.28 0.05 72);
+
+  --chart-1: oklch(0.363 0.223 265);
+  --chart-2: oklch(0.52 0.11 72);
+  --chart-3: oklch(0.52 0.13 155);
+  --chart-4: oklch(0.7 0.15 76);
+  --chart-5: oklch(0.5 0.16 310);
+
+  /*
+    الشريط الجانبي أزرق ملكي في الوضعين — هو مرساة الهوية: أول ما تقع عليه
+    العين، ولا يتبدّل بتبدّل السمة فيبقى البرنامج معروفاً من لمحة.
+  */
+  --sidebar: oklch(0.363 0.223 265);
+  --sidebar-foreground: oklch(0.95 0.01 250);
+  --sidebar-primary: oklch(0.8 0.11 250);
+  --sidebar-primary-foreground: oklch(0.3 0.19 265);
+  --sidebar-accent: oklch(0.45 0.2 265);
+  --sidebar-accent-foreground: oklch(0.98 0.005 250);
+  --sidebar-border: oklch(0.46 0.19 265);
+  --sidebar-ring: oklch(0.8 0.11 250);
+}
+
+/*
+ * السمة الداكنة للشاشة وحدها.
+ *
+ * الورق أبيض دائماً. حين كانت هذه المتغيّرات تسري على الطباعة أيضاً كانت
+ * البطاقة تخرج بنصٍّ فاتح — والمتصفّح لا يطبع خلفيات الصفحة — فيصل إلى
+ * المعمل ورقٌ شبه فارغ. وبتقييدها بالشاشة تعود قيم `:root` الفاتحة من
+ * تلقائها عند الطباعة، بلا نسخ ثانٍ للّوحة يُنسى تحديثه.
+ */
+@media screen {
+  .dark {
+    /* الرمادي الصناعي خلفيةً، مُعتَماً إلى حدّ يريح العين ساعاتٍ طويلة */
+    --background: oklch(0.205 0.005 145);
+    --foreground: oklch(0.94 0.02 79);
+    --card: oklch(0.255 0.005 145);
+    --card-foreground: oklch(0.94 0.02 79);
+    --popover: oklch(0.275 0.005 145);
+    --popover-foreground: oklch(0.94 0.02 79);
+
+    /* الأزرق نفسه بدرجة 262–265، مرفوع الإضاءة ليُقرأ على الداكن */
+    --primary: oklch(0.68 0.17 262);
+    --primary-foreground: oklch(0.17 0.005 145);
+
+    --secondary: oklch(0.3 0.005 145);
+    --secondary-foreground: oklch(0.94 0.02 79);
+    --muted: oklch(0.3 0.005 145);
+    --muted-foreground: oklch(0.7 0.012 79);
+    --accent: oklch(0.32 0.03 79);
+    --accent-foreground: oklch(0.92 0.04 79);
+    --destructive: oklch(0.65 0.19 27);
+    --destructive-foreground: oklch(0.17 0.005 145);
+    --border: oklch(0.345 0.005 145);
+    --input: oklch(0.37 0.006 145);
+    --ring: oklch(0.68 0.17 262);
+
+    --kraft: oklch(0.76 0.11 74);
+    --kraft-foreground: oklch(0.21 0.03 72);
+    --success: oklch(0.72 0.14 158);
+    --success-foreground: oklch(0.19 0.03 160);
+    --warning: oklch(0.81 0.14 78);
+    --warning-foreground: oklch(0.23 0.04 72);
+
+    --chart-1: oklch(0.68 0.17 262);
+    --chart-2: oklch(0.76 0.11 74);
+    --chart-3: oklch(0.72 0.14 158);
+    --chart-4: oklch(0.81 0.14 78);
+    --chart-5: oklch(0.7 0.15 310);
+
+    --sidebar: oklch(0.265 0.155 265);
+    --sidebar-foreground: oklch(0.95 0.012 250);
+    --sidebar-primary: oklch(0.8 0.11 250);
+    --sidebar-primary-foreground: oklch(0.22 0.14 265);
+    --sidebar-accent: oklch(0.36 0.17 265);
+    --sidebar-accent-foreground: oklch(0.97 0.006 250);
+    --sidebar-border: oklch(0.37 0.16 265);
+    --sidebar-ring: oklch(0.8 0.11 250);
+  }
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-kraft: var(--kraft);
+  --color-kraft-foreground: var(--kraft-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  /* القاهرة خطّ الواجهة كلها: رسميّ متّزن، والعناوين منه بوزن أثقل */
+  --font-sans: var(--font-cairo), 'Segoe UI', system-ui, sans-serif;
+  --font-display: var(--font-cairo), 'Segoe UI', system-ui, sans-serif;
+  --font-mono: var(--font-plex-mono), 'Cascadia Mono', Consolas, monospace;
+
+  /*
+    ───────────────── سُلَّم الخطّ ─────────────────
+    سبعة مقاسات لا أكثر، كلٌّ أكبر من سابقه بخطوة محسوسة. كانت الواجهة
+    تستعمل تسعة مقاسات منها أربعة مكتوبة بالبكسل داخل الأصناف
+    (‎10px و11px و12px و13px)، فلا يُعرف أيّها لماذا.
+
+    السُّلَّم أكثف من سُلَّم Tailwind الافتراضي بدرجة: هذا برنامج جداول
+    كثيفة لا صفحة تسويق، والمقاس 14 يكفي للنصّ العادي حيث كان 16.
+
+    ارتفاع السطر أوسع من المعتاد: الحرف العربي له نقاط فوقه وتحته،
+    والسطر الضيّق يجعل نقاط السطر التالي تلامس حروف السابق.
+  */
+  --text-2xs: 0.6875rem; /* 11px — تسميات الحقول والتلميحات */
+  --text-2xs--line-height: 1.05rem;
+  --text-xs: 0.75rem; /* 12px — نصّ ثانوي، شارات */
+  --text-xs--line-height: 1.15rem;
+  --text-sm: 0.8125rem; /* 13px — خانات الجداول */
+  --text-sm--line-height: 1.3rem;
+  --text-base: 0.875rem; /* 14px — النصّ العادي والحقول */
+  --text-base--line-height: 1.45rem;
+  --text-lg: 1rem; /* 16px — عناوين الأقسام */
+  --text-lg--line-height: 1.55rem;
+  --text-xl: 1.125rem; /* 18px — عنوان النافذة */
+  --text-xl--line-height: 1.7rem;
+  --text-2xl: 1.375rem; /* 22px — عنوان الصفحة */
+  --text-2xl--line-height: 1.95rem;
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans text-base antialiased;
+    /* أرقام مترصّفة في كل الواجهة: الجداول لا تهتزّ خاناتها بين ١ و٨ */
+    font-variant-numeric: tabular-nums;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+    /* «القاهرة» حروفها عريضة قليلاً في العناوين: تضييق يسير يشدّها */
+    letter-spacing: -0.01em;
+  }
+
+  /* الأرقام في الجداول والحقول أحادية العرض حتى تتراصف الخانات */
+  .num,
+  input[type='number'],
+  input[data-numeric],
+  td.num {
+    font-family: var(--font-mono);
+    font-variant-numeric: tabular-nums;
+  }
+
+  /*
+   * رأس العمود نصٌّ لا رقم. كان صنف `num` يُوضع على الرأس كما يُوضع على
+   * خاناته، فيخرج «الغراماج» و«الوزن» بخطّ الأرقام أحادي العرض بينما تبقى
+   * «الصنف» و«الزبون» بخطّ الواجهة: رؤوسٌ بخطّين في الجدول الواحد. الترصيف
+   * تحتاجه الخانات لا الرأس، فالرأس يبقى على خطّ الواجهة دائماً.
+   */
+  th.num,
+  th .num {
+    font-family: var(--font-sans);
+  }
+
+  /* الأرقام والقياسات تبقى من اليسار لليمين داخل نصّ عربي */
+  .ltr {
+    direction: ltr;
+    unicode-bidi: isolate;
+  }
+}
+
+@layer components {
+  /* بطاقة إحصاء: رقم كبير وعنوان صغير */
+  .stat-value {
+    @apply font-mono text-2xl font-semibold tabular-nums tracking-tight;
+  }
+
+  /* صفّ جدول قابل للنقر */
+  .row-link {
+    @apply cursor-pointer transition-colors hover:bg-muted/60;
+  }
+}
+
+/* شريط التمرير أنحف وأهدأ */
+@layer utilities {
+  .scroll-slim::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+  .scroll-slim::-webkit-scrollbar-thumb {
+    background: var(--border);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+  .scroll-slim::-webkit-scrollbar-thumb:hover {
+    background: var(--muted-foreground);
+    background-clip: content-box;
+  }
+}
+
+/* الطباعة: البطاقة وحدها على الورق */
+@page {
+  size: A4;
+  /* هامش صريح: المتصفّحات تختلف في هامشها الافتراضي، فتخرج النسخة
+     من جهازٍ أضيق منها من جهازٍ آخر */
+  margin: 12mm;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #fff;
+  }
+
+  /* رأس الجدول يتكرّر في أعلى كل صفحة حين يمتدّ الجدول صفحتين */
+  thead {
+    display: table-header-group;
+  }
+
+  /* اللصق عند التمرير شأن الشاشة؛ على الورق يزحف الرأس فوق الصفوف */
+  [data-slot='table-header'] {
+    position: static !important;
+  }
+  .print-sheet {
+    box-shadow: none !important;
+    border: 1px solid #333 !important;
+  }
+
+  /*
+    البطاقة صارت تُعرض في نافذة، والطباعة من داخلها. النافذة عنصر ثابت
+    بارتفاع محدود فوق ستارة سوداء: لو طُبعت كما هي لخرجت صفحة واحدة سوداء
+    فيها جزء من المحتوى. هنا نُخفي الستارة ونُعيد النافذة عنصراً عادياً
+    يمتدّ بطوله، ونُخفي الصفحة التي خلفها.
+  */
+  [data-slot='dialog-overlay'] {
+    display: none !important;
+  }
+
+  [data-slot='dialog-content'] {
+    position: static !important;
+    max-width: 100% !important;
+    max-height: none !important;
+    width: 100% !important;
+    transform: none !important;
+    /* Tailwind 4 يكتب `translate-x-1/2` في خاصية `translate` لا في
+       `transform`: بدون هذا السطر تبقى النافذة مزاحةً نصف عرضها
+       فيُقَصّ نصف البطاقة خارج الورقة */
+    translate: none !important;
+    overflow: visible !important;
+    border: 0 !important;
+    box-shadow: none !important;
+  }
+
+  [data-slot='dialog-body'] {
+    overflow: visible !important;
+    max-height: none !important;
+    padding: 0 !important;
+  }
+
+  /* الجدول داخل النافذة يتمرّر على الشاشة؛ على الورق يظهر كاملاً */
+  [data-slot='table-shell'] {
+    max-height: none !important;
+    /* الحاوية تحجز ارتفاع عشرة صفوف لئلا تهتزّ الصفحة مع البحث؛ على
+       الورق يصير الحجز مربّعاً فارغاً تحت آخر صفّ */
+    min-height: 0 !important;
+    overflow: visible !important;
+    border: 1px solid #333 !important;
+  }
+
+  /*
+    ما دامت نافذة مفتوحة، لا يُطبع غيرها. وإخفاء main وحده لا يكفي:
+    هيكل التطبيق من حوله طوله min-h-dvh، فيبقى يحجز ارتفاع شاشةٍ
+    كاملة — صفحةٌ أولى بيضاء تخرج من الطابعة قبل البطاقة. فيُخفى كل
+    ما في body إلا النافذة نفسها ومن يحويها.
+  */
+  body:has([data-slot='dialog-content'])
+    > *:not([data-slot='dialog-content']):not(:has([data-slot='dialog-content'])) {
+    display: none !important;
+  }
+
+  /* صفّ الجدول لا يُقطع بين صفحتين */
+  tr {
+    break-inside: avoid;
+  }
+}
